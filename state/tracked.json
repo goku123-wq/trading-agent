@@ -126,15 +126,6 @@
     "target": 389.1
   },
   {
-    "entry": 1069.2,
-    "opened": "2026-11-05",
-    "side": "LONG",
-    "source": "report",
-    "stop": 987.37,
-    "symbol": "NAM-INDIA",
-    "target": 1232.85
-  },
-  {
     "entry": 3560.0,
     "opened": "2026-11-06",
     "side": "LONG",
@@ -207,15 +198,6 @@
     "target": 3375.78
   },
   {
-    "entry": 1776.4,
-    "opened": "2026-11-16",
-    "side": "LONG",
-    "source": "report",
-    "stop": 1613.85,
-    "symbol": "TECHM",
-    "target": 2101.5
-  },
-  {
     "entry": 423.61,
     "opened": "2026-11-16",
     "side": "LONG",
@@ -261,15 +243,6 @@
     "target": 5196.78
   },
   {
-    "entry": 10817.0,
-    "opened": "2026-11-19",
-    "side": "LONG",
-    "source": "report",
-    "stop": 10320.68,
-    "symbol": "BAJAJ-AUTO",
-    "target": 11809.63
-  },
-  {
     "entry": 2713.4,
     "opened": "2026-11-19",
     "side": "LONG",
@@ -295,15 +268,6 @@
     "stop": 1881.94,
     "symbol": "COFORGE",
     "target": 2496.23
-  },
-  {
-    "entry": 4763.7,
-    "opened": "2026-11-23",
-    "side": "LONG",
-    "source": "report",
-    "stop": 4562.4,
-    "symbol": "TORNTPHARM",
-    "target": 5166.31
   },
   {
     "entry": 2468.4,
@@ -349,5 +313,14 @@
     "stop": 196.36,
     "symbol": "ADANIPOWER",
     "target": 232.17
+  },
+  {
+    "entry": 734.15,
+    "opened": "2026-11-30",
+    "side": "LONG",
+    "source": "report",
+    "stop": 676.36,
+    "symbol": "LENSKART",
+    "target": 849.73
   }
 ]
