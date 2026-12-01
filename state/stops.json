@@ -54,15 +54,6 @@
     "target": 1573.05
   },
   {
-    "entry": 1307.0,
-    "opened": "2026-10-29",
-    "side": "LONG",
-    "source": "report",
-    "stop": 1216.03,
-    "symbol": "ADANIGREEN",
-    "target": 1488.95
-  },
-  {
     "entry": 159.0,
     "opened": "2026-11-02",
     "side": "LONG",
@@ -288,15 +279,6 @@
     "target": 216.17
   },
   {
-    "entry": 4936.0,
-    "opened": "2026-11-25",
-    "side": "LONG",
-    "source": "report",
-    "stop": 4690.09,
-    "symbol": "HAL",
-    "target": 5427.81
-  },
-  {
     "entry": 217.48,
     "opened": "2026-11-25",
     "side": "LONG",
@@ -322,5 +304,41 @@
     "stop": 676.36,
     "symbol": "LENSKART",
     "target": 849.73
+  },
+  {
+    "entry": 1867.6,
+    "opened": "2026-12-01",
+    "side": "LONG",
+    "source": "report",
+    "stop": 1773.73,
+    "symbol": "ADANIPORTS",
+    "target": 2055.33
+  },
+  {
+    "entry": 1378.3,
+    "opened": "2026-12-01",
+    "side": "LONG",
+    "source": "report",
+    "stop": 1279.76,
+    "symbol": "DRREDDY",
+    "target": 1575.38
+  },
+  {
+    "entry": 14570.0,
+    "opened": "2026-12-01",
+    "side": "LONG",
+    "source": "report",
+    "stop": 13339.9,
+    "symbol": "APARINDS",
+    "target": 17030.19
+  },
+  {
+    "entry": 1441.5,
+    "opened": "2026-12-01",
+    "side": "LONG",
+    "source": "report",
+    "stop": 1344.97,
+    "symbol": "MEDANTA",
+    "target": 1634.57
   }
 ]
