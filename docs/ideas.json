@@ -957,55 +957,9 @@
   ]
  },
  "morning": {
-  "day": "2026-11-30",
-  "generated": "2026-11-30T10:00+05:30",
-  "setups": [
-   {
-    "symbol": "BDL",
-    "action": "BUY",
-    "entry": 1104.5,
-    "stop": 1087.64,
-    "target": 1129.78,
-    "score": 80,
-    "cap": "Mid",
-    "reasons": [
-     "gap +0.9%",
-     "broke above 9:15-10:00 high",
-     "above VWAP",
-     "daily trend up"
-    ]
-   },
-   {
-    "symbol": "BHARATFORG",
-    "action": "BUY",
-    "entry": 1815.4,
-    "stop": 1787.97,
-    "target": 1856.55,
-    "score": 80,
-    "cap": "Mid",
-    "reasons": [
-     "gap +0.7%",
-     "broke above 9:15-10:00 high",
-     "above VWAP",
-     "daily trend up"
-    ]
-   },
-   {
-    "symbol": "MOTILALOFS",
-    "action": "BUY",
-    "entry": 1248.1,
-    "stop": 1230.07,
-    "target": 1275.15,
-    "score": 80,
-    "cap": "Mid",
-    "reasons": [
-     "gap +0.6%",
-     "broke above 9:15-10:00 high",
-     "above VWAP",
-     "daily trend up"
-    ]
-   }
-  ],
-  "mood": "Bullish"
+  "day": "2026-12-01",
+  "generated": "2026-12-01T10:00+05:30",
+  "setups": [],
+  "mood": "Bearish"
  }
 }
