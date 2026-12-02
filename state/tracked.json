@@ -340,5 +340,14 @@
     "stop": 1344.97,
     "symbol": "MEDANTA",
     "target": 1634.57
+  },
+  {
+    "entry": 4430.8,
+    "opened": "2026-12-02",
+    "side": "LONG",
+    "source": "report",
+    "stop": 4167.99,
+    "symbol": "TVSMOTOR",
+    "target": 4956.42
   }
 ]

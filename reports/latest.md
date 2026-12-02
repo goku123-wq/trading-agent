@@ -1,4 +1,4 @@
-# Daily trade report, 01 Dec 2026
+# Daily trade report, 02 Dec 2026
 
 > Rule-based signals for education only. Not financial advice. Do your own research.
 
@@ -16,60 +16,62 @@ _No positions listed. Add them to config/positions.csv._
 
 | Stock | Action | Entry | Stop | Target | Qty | Capital | Profit at target | Loss at stop | Cap |
 |---|---|---|---|---|---|---|---|---|---|
-| ADANIPORTS | BUY | 1867.6 | 1773.73 | 2055.33 | 5 | ₹9.3k | ₹939 | ₹469 | Large |
-| DRREDDY | BUY | 1378.3 | 1279.76 | 1575.38 | 5 | ₹6.9k | ₹985 | ₹493 | Large |
-| PIDILITIND | BUY | 1600.1 | 1503.7 | 1792.89 | 5 | ₹8.0k | ₹964 | ₹482 | Large |
-| APARINDS | BUY | 14570.0 | 13339.9 | 17030.19 | 1 | ₹14.6k | ₹2.5k | ₹1.2k | Mid |
-| MEDANTA | BUY | 1441.5 | 1344.97 | 1634.57 | 5 | ₹7.2k | ₹965 | ₹483 | Mid |
-| **Total** | | | | | | **₹46.0k** | **₹6.3k** | **₹3.2k** | |
+| TVSMOTOR | BUY | 4430.8 | 4167.99 | 4956.42 | 1 | ₹4.4k | ₹526 | ₹263 | Large |
+| ADANIPORTS | BUY | 1904.0 | 1802.88 | 2106.25 | 4 | ₹7.6k | ₹809 | ₹404 | Large |
+| MOTHERSON | BUY | 167.5 | 156.04 | 190.42 | 43 | ₹7.2k | ₹986 | ₹493 | Large |
+| APARINDS | BUY | 15010.0 | 13750.63 | 17528.75 | 2 | ₹30.0k | ₹5.0k | ₹2.5k | Mid |
+| **Total** | | | | | | **₹49.3k** | **₹7.4k** | **₹3.7k** | |
 
-Uses ₹46.0k of your ₹50.0k | +₹6.3k at targets | -₹3.2k if all stops hit
+Uses ₹49.3k of your ₹50.0k | +₹7.4k at targets | -₹3.7k if all stops hit
 
 ## Intraday basket for next session
 
 | Stock | Action | Entry | Stop | Target | Qty | Capital | Profit at target | Loss at stop | Cap |
 |---|---|---|---|---|---|---|---|---|---|
-| POLICYBZR | BUY above | 1195.51 | 1155.0 | 1256.28 | 8 | ₹9.6k | ₹486 | ₹324 | Mid |
-| MEESHO | BUY above | 267.44 | 260.0 | 278.61 | 36 | ₹9.6k | ₹402 | ₹268 | Mid |
-| IREDA | BUY above | 129.52 | 126.06 | 134.72 | 78 | ₹10.1k | ₹406 | ₹270 | Mid |
-| INFY | BUY above | 1188.6 | 1157.4 | 1235.39 | 8 | ₹9.5k | ₹374 | ₹250 | Large |
-| BANKINDIA | BUY above | 167.72 | 163.63 | 173.86 | 66 | ₹11.1k | ₹405 | ₹270 | Mid |
-| **Total** | | | | | | **₹49.9k** | **₹2.1k** | **₹1.4k** | |
+| LTTS | BUY above | 4422.86 | 4333.0 | 4557.65 | 4 | ₹17.7k | ₹539 | ₹359 | Mid |
+| NYKAA | BUY above | 364.33 | 357.0 | 375.33 | 35 | ₹12.8k | ₹385 | ₹257 | Mid |
+| KPRMILL | BUY above | 1215.43 | 1191.8 | 1250.87 | 8 | ₹9.7k | ₹284 | ₹189 | Mid |
+| VOLTAS | BUY above | 1194.94 | 1172.5 | 1228.59 | 8 | ₹9.6k | ₹269 | ₹180 | Mid |
+| **Total** | | | | | | **₹49.7k** | **₹1.5k** | **₹985** | |
 
-Uses ₹49.9k of your ₹50.0k | +₹2.1k at targets | -₹1.4k if all stops hit
+Uses ₹49.7k of your ₹50.0k | +₹1.5k at targets | -₹985 if all stops hit
 ⚠️ ₹5.0k needs more capital than ₹50.0k on these picks; sized down to fit.
 
 ## All long-term buys
 
 | Stock | Action | Entry | Stop | Target | R:R | Score | Cap | Why |
 |---|---|---|---|---|---|---|---|---|
-| ADANIPORTS | BUY | 1867.6 | 1773.73 | 2055.33 | 2.0 | 90 | Large | uptrend: price and 50-day above 200-day average; pulled back near 20-day/50-day average; RSI 50 and turning up; up day on above-average volume |
-| APARINDS | BUY | 14570.0 | 13339.9 | 17030.19 | 2.0 | 90 | Mid | uptrend: price and 50-day above 200-day average; pulled back near 20-day/50-day average; RSI 46 and turning up; up day on above-average volume |
-| DRREDDY | BUY | 1378.3 | 1279.76 | 1575.38 | 2.0 | 80 | Large | uptrend: price and 50-day above 200-day average; pulled back near 20-day/50-day average; RSI 59 and turning up |
-| JSWSTEEL | BUY | 1333.4 | 1259.8 | 1480.6 | 2.0 | 80 | Large | uptrend: price and 50-day above 200-day average; pulled back near 20-day/50-day average; RSI 58 and turning up |
-| PIDILITIND | BUY | 1600.1 | 1503.7 | 1792.89 | 2.0 | 80 | Large | uptrend: price and 50-day above 200-day average; pulled back near 20-day/50-day average; RSI 58 and turning up |
-| ZYDUSLIFE | BUY | 1195.4 | 1133.21 | 1319.78 | 2.0 | 80 | Large | uptrend: price and 50-day above 200-day average; pulled back near 20-day/50-day average; RSI 52 and turning up |
-| MEDANTA | BUY | 1441.5 | 1344.97 | 1634.57 | 2.0 | 80 | Mid | uptrend: price and 50-day above 200-day average; pulled back near 20-day/50-day average; RSI 54 and turning up |
-| NAUKRI | BUY | 1220.0 | 1151.33 | 1357.34 | 2.0 | 80 | Mid | uptrend: price and 50-day above 200-day average; pulled back near 20-day/50-day average; RSI 55 and turning up |
-| LGEINDIA | BUY | 1765.4 | 1664.4 | 1967.39 | 2.0 | 80 | Mid | uptrend: price and 50-day above 200-day average; pulled back near 20-day/50-day average; RSI 55 and turning up |
-| MPHASIS | BUY | 2468.0 | 2302.97 | 2798.06 | 2.0 | 80 | Mid | uptrend: price and 50-day above 200-day average; pulled back near 20-day/50-day average; RSI 51 and turning up |
-| OFSS | BUY | 9700.0 | 9131.05 | 10837.91 | 2.0 | 80 | Mid | uptrend: price and 50-day above 200-day average; pulled back near 20-day/50-day average; RSI 45 and turning up |
-| GAIL | BUY | 190.92 | 174.37 | 224.02 | 2.0 | 70 | Large | uptrend: price and 50-day above 200-day average; RSI 63 and turning up; up day on above-average volume |
-| BHEL | BUY | 446.35 | 416.05 | 506.96 | 2.0 | 70 | Mid | uptrend: price and 50-day above 200-day average; RSI 61 and turning up; up day on above-average volume |
+| ADANIPORTS | BUY | 1904.0 | 1802.88 | 2106.25 | 2.0 | 90 | Large | uptrend: price and 50-day above 200-day average; pulled back near 20-day/50-day average; RSI 56 and turning up; up day on above-average volume |
+| TVSMOTOR | BUY | 4430.8 | 4167.99 | 4956.42 | 2.0 | 90 | Large | uptrend: price and 50-day above 200-day average; pulled back near 20-day/50-day average; RSI 51 and turning up; up day on above-average volume |
+| APARINDS | BUY | 15010.0 | 13750.63 | 17528.75 | 2.0 | 90 | Mid | uptrend: price and 50-day above 200-day average; pulled back near 20-day/50-day average; RSI 52 and turning up; up day on above-average volume |
+| OFSS | BUY | 9761.0 | 9203.11 | 10876.77 | 2.0 | 90 | Mid | uptrend: price and 50-day above 200-day average; pulled back near 20-day/50-day average; RSI 47 and turning up; up day on above-average volume |
+| MOTHERSON | BUY | 167.5 | 156.04 | 190.42 | 2.0 | 80 | Large | uptrend: price and 50-day above 200-day average; pulled back near 20-day/50-day average; RSI 54 and turning up |
+| ZYDUSLIFE | BUY | 1199.0 | 1138.75 | 1319.5 | 2.0 | 80 | Large | uptrend: price and 50-day above 200-day average; pulled back near 20-day/50-day average; RSI 52 and turning up |
+| EMBASSY | BUY | 421.43 | 409.57 | 445.15 | 2.0 | 80 | Mid | uptrend: price and 50-day above 200-day average; pulled back near 20-day/50-day average; RSI 52 and turning up |
+| NYKAA | BUY | 360.4 | 339.83 | 401.54 | 2.0 | 80 | Mid | uptrend: price and 50-day above 200-day average; pulled back near 20-day/50-day average; RSI 56 and turning up |
+| MEDANTA | BUY | 1445.5 | 1351.16 | 1634.18 | 2.0 | 80 | Mid | uptrend: price and 50-day above 200-day average; pulled back near 20-day/50-day average; RSI 55 and turning up |
+| FLUOROCHEM | BUY | 4872.2 | 4483.32 | 5649.96 | 2.0 | 80 | Mid | uptrend: price and 50-day above 200-day average; pulled back near 20-day/50-day average; RSI 57 and turning up |
+| PHOENIXLTD | BUY | 2255.0 | 1989.74 | 2785.52 | 2.0 | 80 | Mid | uptrend: price and 50-day above 200-day average; pulled back near 20-day/50-day average; RSI 59 and turning up |
+| TATACOMM | BUY | 1721.5 | 1619.26 | 1925.98 | 2.0 | 80 | Mid | uptrend: price and 50-day above 200-day average; pulled back near 20-day/50-day average; RSI 49 and turning up |
+| SIEMENS | BUY | 3749.5 | 3523.63 | 4201.23 | 2.0 | 70 | Large | uptrend: price and 50-day above 200-day average; RSI 61 and turning up; up day on above-average volume |
+| BHEL | BUY | 446.5 | 416.57 | 506.36 | 2.0 | 70 | Mid | uptrend: price and 50-day above 200-day average; RSI 61 and turning up; up day on above-average volume |
+| IPCALAB | BUY | 1820.1 | 1663.36 | 2133.58 | 2.0 | 70 | Mid | uptrend: price and 50-day above 200-day average; pulled back near 20-day/50-day average; up day on above-average volume |
 
 ## Long-term exits / avoid
 
 | Stock | Action | Entry | Stop | Target | R:R | Score | Cap | Why |
 |---|---|---|---|---|---|---|---|---|
-| ADANIGREEN | SELL/EXIT | 1215.0 | 1313.77 | 1017.47 | 2.0 | 80 | Large | closed below 200-day average |
-| BAJAJ-AUTO | SELL/EXIT | 10234.0 | 10793.28 | 9115.45 | 2.0 | 80 | Large | closed below 200-day average |
-| BAJAJFINSV | SELL/EXIT | 1839.1 | 1937.3 | 1642.7 | 2.0 | 80 | Large | closed below 200-day average |
-| POWERGRID | SELL/EXIT | 271.55 | 286.17 | 242.31 | 2.0 | 80 | Large | closed below 200-day average |
-| AUBANK | SELL/EXIT | 981.5 | 1044.32 | 855.86 | 2.0 | 80 | Mid | closed below 200-day average |
-| BHARTIHEXA | SELL/EXIT | 1547.3 | 1654.7 | 1332.5 | 2.0 | 80 | Mid | closed below 200-day average |
-| COROMANDEL | SELL/EXIT | 1956.8 | 2068.11 | 1734.17 | 2.0 | 80 | Mid | closed below 200-day average |
-| EMBASSY | SELL/EXIT | 420.12 | 432.22 | 395.92 | 2.0 | 80 | Mid | closed below 200-day average |
-| SRF | SELL/EXIT | 2588.3 | 2700.09 | 2364.72 | 2.0 | 80 | Mid | closed below 200-day average |
+| IOC | SELL/EXIT | 141.14 | 147.77 | 127.89 | 2.0 | 80 | Large | closed below 200-day average |
+| JINDALSTEL | SELL/EXIT | 1134.3 | 1190.77 | 1021.36 | 2.0 | 80 | Large | closed below 200-day average |
+| LTM | SELL/EXIT | 4234.0 | 4501.78 | 3698.44 | 2.0 | 80 | Large | closed below 200-day average |
+| TMCV | SELL/EXIT | 420.25 | 451.53 | 357.69 | 2.0 | 80 | Large | closed below 200-day average |
+| ENDURANCE | SELL/EXIT | 2576.3 | 2740.96 | 2246.99 | 2.0 | 80 | Mid | closed below 200-day average |
+| GMRAIRPORT | SELL/EXIT | 98.89 | 104.94 | 86.79 | 2.0 | 80 | Mid | closed below 200-day average |
+| GODREJIND | SELL/EXIT | 1073.1 | 1151.49 | 916.32 | 2.0 | 80 | Mid | closed below 200-day average |
+| ICICIGI | SELL/EXIT | 1689.6 | 1772.68 | 1523.44 | 2.0 | 80 | Mid | closed below 200-day average |
+| JSL | SELL/EXIT | 713.95 | 756.77 | 628.31 | 2.0 | 80 | Mid | closed below 200-day average |
+| LINDEINDIA | SELL/EXIT | 6736.5 | 7163.26 | 5882.99 | 2.0 | 80 | Mid | closed below 200-day average |
+| TATAINVEST | SELL/EXIT | 636.35 | 679.76 | 549.52 | 2.0 | 80 | Mid | closed below 200-day average |
 
 ## Intraday watchlist for next session
 
@@ -78,43 +80,40 @@ Trigger only if price crosses the entry level after 9:30 AM. Square off by 3:15 
 
 | Stock | Action | Entry | Stop | Target | R:R | Score | Cap | Why |
 |---|---|---|---|---|---|---|---|---|
-| HDFCLIFE | BUY above | 604.64 | 592.05 | 623.52 | 1.5 | 70 | Large | narrowest range of last 7 days (NR7); inside day; trend up (above 20 and 50-day averages) |
-| ICICIBANK | BUY above | 1665.12 | 1639.8 | 1703.1 | 1.5 | 70 | Large | narrowest range of last 7 days (NR7); inside day; trend up (above 20 and 50-day averages) |
-| ITC | BUY above | 311.2 | 307.35 | 316.97 | 1.5 | 70 | Large | narrowest range of last 7 days (NR7); inside day; trend up (above 20 and 50-day averages) |
-| INFY | BUY above | 1188.6 | 1157.4 | 1235.39 | 1.5 | 70 | Large | narrowest range of last 7 days (NR7); inside day; trend up (above 20 and 50-day averages) |
-| PFC | BUY above | 335.8 | 330.5 | 343.74 | 1.5 | 70 | Large | narrowest range of last 7 days (NR7); inside day; trend up (above 20 and 50-day averages) |
-| SBIN | BUY above | 1150.99 | 1135.0 | 1174.98 | 1.5 | 70 | Large | narrowest range of last 7 days (NR7); inside day; trend up (above 20 and 50-day averages) |
-| VBL | BUY above | 436.15 | 429.0 | 446.87 | 1.5 | 70 | Large | narrowest range of last 7 days (NR7); inside day; trend up (above 20 and 50-day averages) |
-| ABBOTINDIA | BUY above | 27959.46 | 27375.0 | 28836.16 | 1.5 | 70 | Mid | narrowest range of last 7 days (NR7); inside day; trend up (above 20 and 50-day averages) |
-| BANKINDIA | BUY above | 167.72 | 163.63 | 173.86 | 1.5 | 70 | Mid | narrowest range of last 7 days (NR7); inside day; trend up (above 20 and 50-day averages) |
-| FORTIS | BUY above | 835.68 | 824.6 | 852.31 | 1.5 | 70 | Mid | narrowest range of last 7 days (NR7); inside day; trend up (above 20 and 50-day averages) |
-| GLAXO | BUY above | 2883.07 | 2821.0 | 2976.17 | 1.5 | 70 | Mid | narrowest range of last 7 days (NR7); inside day; trend up (above 20 and 50-day averages) |
-| HUDCO | SELL below | 154.77 | 157.75 | 150.3 | 1.5 | 70 | Mid | narrowest range of last 7 days (NR7); inside day; trend down (below 20 and 50-day averages) |
-| ICICIAMC | BUY above | 2979.43 | 2932.3 | 3050.12 | 1.5 | 70 | Mid | narrowest range of last 7 days (NR7); inside day; trend up (above 20 and 50-day averages) |
-| IREDA | BUY above | 129.52 | 126.06 | 134.72 | 1.5 | 70 | Mid | narrowest range of last 7 days (NR7); inside day; trend up (above 20 and 50-day averages) |
-| LINDEINDIA | BUY above | 6929.16 | 6798.0 | 7125.89 | 1.5 | 70 | Mid | narrowest range of last 7 days (NR7); inside day; trend up (above 20 and 50-day averages) |
-| MEESHO | BUY above | 267.44 | 260.0 | 278.61 | 1.5 | 70 | Mid | narrowest range of last 7 days (NR7); inside day; trend up (above 20 and 50-day averages) |
-| NLCINDIA | SELL below | 232.77 | 237.35 | 225.9 | 1.5 | 70 | Mid | narrowest range of last 7 days (NR7); inside day; trend down (below 20 and 50-day averages) |
-| NTPCGREEN | SELL below | 81.75 | 82.41 | 80.77 | 1.48 | 70 | Mid | narrowest range of last 7 days (NR7); inside day; trend down (below 20 and 50-day averages) |
-| POLICYBZR | BUY above | 1195.51 | 1155.0 | 1256.28 | 1.5 | 70 | Mid | narrowest range of last 7 days (NR7); inside day; trend up (above 20 and 50-day averages) |
-| PERSISTENT | BUY above | 6368.79 | 6217.5 | 6595.71 | 1.5 | 70 | Mid | narrowest range of last 7 days (NR7); inside day; trend up (above 20 and 50-day averages) |
-| PREMIERENE | SELL below | 821.51 | 837.5 | 797.53 | 1.5 | 70 | Mid | narrowest range of last 7 days (NR7); inside day; trend down (below 20 and 50-day averages) |
-| HINDALCO | SELL below | 907.78 | 924.7 | 882.4 | 1.5 | 50 | Large | narrowest range of last 7 days (NR7); trend down (below 20 and 50-day averages) |
-| LTM | BUY above | 4413.05 | 4325.9 | 4543.77 | 1.5 | 50 | Large | narrowest range of last 7 days (NR7); trend up (above 20 and 50-day averages) |
-| SHRIRAMFIN | SELL below | 913.19 | 937.4 | 876.88 | 1.5 | 50 | Large | narrowest range of last 7 days (NR7); trend down (below 20 and 50-day averages) |
-| VEDL | SELL below | 241.51 | 245.46 | 235.58 | 1.5 | 50 | Large | narrowest range of last 7 days (NR7); trend down (below 20 and 50-day averages) |
-| BHARTIHEXA | SELL below | 1532.73 | 1578.9 | 1463.47 | 1.5 | 50 | Mid | narrowest range of last 7 days (NR7); trend down (below 20 and 50-day averages) |
-| CRISIL | SELL below | 3909.84 | 3971.4 | 3817.5 | 1.5 | 50 | Mid | narrowest range of last 7 days (NR7); trend down (below 20 and 50-day averages) |
-| COCHINSHIP | SELL below | 1136.23 | 1158.0 | 1103.58 | 1.5 | 50 | Mid | narrowest range of last 7 days (NR7); trend down (below 20 and 50-day averages) |
-| EXIDEIND | BUY above | 396.68 | 388.25 | 409.33 | 1.5 | 50 | Mid | narrowest range of last 7 days (NR7); trend up (above 20 and 50-day averages) |
-| GODREJPROP | BUY above | 1965.34 | 1923.9 | 2027.49 | 1.5 | 50 | Mid | narrowest range of last 7 days (NR7); trend up (above 20 and 50-day averages) |
-| HDBFS | SELL below | 534.62 | 544.95 | 519.12 | 1.5 | 50 | Mid | narrowest range of last 7 days (NR7); trend down (below 20 and 50-day averages) |
-| HINDCOPPER | SELL below | 411.59 | 417.0 | 403.47 | 1.5 | 50 | Mid | narrowest range of last 7 days (NR7); trend down (below 20 and 50-day averages) |
-| NAUKRI | BUY above | 1230.63 | 1204.0 | 1270.58 | 1.5 | 50 | Mid | narrowest range of last 7 days (NR7); trend up (above 20 and 50-day averages) |
-| JSWINFRA | BUY above | 359.13 | 349.25 | 373.95 | 1.5 | 50 | Mid | narrowest range of last 7 days (NR7); trend up (above 20 and 50-day averages) |
-| LTF | BUY above | 278.45 | 273.5 | 285.88 | 1.5 | 50 | Mid | narrowest range of last 7 days (NR7); trend up (above 20 and 50-day averages) |
-| LGEINDIA | BUY above | 1787.85 | 1761.9 | 1826.77 | 1.5 | 50 | Mid | narrowest range of last 7 days (NR7); trend up (above 20 and 50-day averages) |
-| MPHASIS | BUY above | 2476.65 | 2411.0 | 2575.13 | 1.5 | 50 | Mid | narrowest range of last 7 days (NR7); trend up (above 20 and 50-day averages) |
-| SUZLON | SELL below | 36.13 | 36.93 | 34.92 | 1.51 | 50 | Mid | narrowest range of last 7 days (NR7); trend down (below 20 and 50-day averages) |
-| UNOMINDA | BUY above | 1396.61 | 1371.6 | 1434.14 | 1.5 | 50 | Mid | narrowest range of last 7 days (NR7); trend up (above 20 and 50-day averages) |
-| UBL | BUY above | 1301.34 | 1278.6 | 1335.45 | 1.5 | 50 | Mid | narrowest range of last 7 days (NR7); trend up (above 20 and 50-day averages) |
+| ADANIGREEN | SELL below | 1210.25 | 1238.0 | 1168.63 | 1.5 | 70 | Large | narrowest range of last 7 days (NR7); inside day; trend down (below 20 and 50-day averages) |
+| AXISBANK | BUY above | 1415.67 | 1393.5 | 1448.92 | 1.5 | 70 | Large | narrowest range of last 7 days (NR7); inside day; trend up (above 20 and 50-day averages) |
+| BEL | BUY above | 420.62 | 413.45 | 431.36 | 1.5 | 70 | Large | narrowest range of last 7 days (NR7); inside day; trend up (above 20 and 50-day averages) |
+| KOTAKBANK | BUY above | 520.83 | 513.45 | 531.9 | 1.5 | 70 | Large | narrowest range of last 7 days (NR7); inside day; trend up (above 20 and 50-day averages) |
+| WIPRO | BUY above | 194.52 | 191.1 | 199.64 | 1.5 | 70 | Large | narrowest range of last 7 days (NR7); inside day; trend up (above 20 and 50-day averages) |
+| DIXON | BUY above | 13423.94 | 13111.0 | 13893.35 | 1.5 | 70 | Mid | narrowest range of last 7 days (NR7); inside day; trend up (above 20 and 50-day averages) |
+| NYKAA | BUY above | 364.33 | 357.0 | 375.33 | 1.5 | 70 | Mid | narrowest range of last 7 days (NR7); inside day; trend up (above 20 and 50-day averages) |
+| KPRMILL | BUY above | 1215.43 | 1191.8 | 1250.87 | 1.5 | 70 | Mid | narrowest range of last 7 days (NR7); inside day; trend up (above 20 and 50-day averages) |
+| LTTS | BUY above | 4422.86 | 4333.0 | 4557.65 | 1.5 | 70 | Mid | narrowest range of last 7 days (NR7); inside day; trend up (above 20 and 50-day averages) |
+| RADICO | BUY above | 4635.51 | 4565.0 | 4741.27 | 1.5 | 70 | Mid | narrowest range of last 7 days (NR7); inside day; trend up (above 20 and 50-day averages) |
+| VOLTAS | BUY above | 1194.94 | 1172.5 | 1228.59 | 1.5 | 70 | Mid | narrowest range of last 7 days (NR7); inside day; trend up (above 20 and 50-day averages) |
+| ADANIENSOL | SELL below | 1328.28 | 1366.7 | 1270.64 | 1.5 | 50 | Large | narrowest range of last 7 days (NR7); trend down (below 20 and 50-day averages) |
+| ADANIENT | SELL below | 2568.76 | 2636.1 | 2467.75 | 1.5 | 50 | Large | narrowest range of last 7 days (NR7); trend down (below 20 and 50-day averages) |
+| BAJFINANCE | BUY above | 1090.49 | 1076.0 | 1112.23 | 1.5 | 50 | Large | narrowest range of last 7 days (NR7); trend up (above 20 and 50-day averages) |
+| ETERNAL | BUY above | 375.39 | 367.65 | 387.01 | 1.5 | 50 | Large | narrowest range of last 7 days (NR7); trend up (above 20 and 50-day averages) |
+| HDFCLIFE | BUY above | 593.08 | 583.3 | 607.76 | 1.5 | 50 | Large | narrowest range of last 7 days (NR7); trend up (above 20 and 50-day averages) |
+| ICICIBANK | BUY above | 1653.86 | 1633.1 | 1684.99 | 1.5 | 50 | Large | narrowest range of last 7 days (NR7); trend up (above 20 and 50-day averages) |
+| INFY | BUY above | 1174.37 | 1144.5 | 1219.17 | 1.5 | 50 | Large | narrowest range of last 7 days (NR7); trend up (above 20 and 50-day averages) |
+| LT | BUY above | 4150.52 | 4098.0 | 4229.3 | 1.5 | 50 | Large | narrowest range of last 7 days (NR7); trend up (above 20 and 50-day averages) |
+| MUTHOOTFIN | SELL below | 2472.34 | 2524.6 | 2393.95 | 1.5 | 50 | Large | narrowest range of last 7 days (NR7); trend down (below 20 and 50-day averages) |
+| NTPC | BUY above | 330.08 | 324.35 | 338.66 | 1.5 | 50 | Large | narrowest range of last 7 days (NR7); trend up (above 20 and 50-day averages) |
+| PIDILITIND | BUY above | 1601.77 | 1576.0 | 1640.42 | 1.5 | 50 | Large | narrowest range of last 7 days (NR7); trend up (above 20 and 50-day averages) |
+| SHRIRAMFIN | SELL below | 902.28 | 924.9 | 868.35 | 1.5 | 50 | Large | narrowest range of last 7 days (NR7); trend down (below 20 and 50-day averages) |
+| ABBOTINDIA | BUY above | 27848.15 | 27305.0 | 28662.86 | 1.5 | 50 | Mid | narrowest range of last 7 days (NR7); trend up (above 20 and 50-day averages) |
+| ATGL | SELL below | 543.73 | 553.2 | 529.53 | 1.5 | 50 | Mid | narrowest range of last 7 days (NR7); trend down (below 20 and 50-day averages) |
+| ASTRAL | SELL below | 1242.97 | 1262.0 | 1214.44 | 1.5 | 50 | Mid | narrowest range of last 7 days (NR7); trend down (below 20 and 50-day averages) |
+| AUROPHARMA | BUY above | 1863.81 | 1824.0 | 1923.51 | 1.5 | 50 | Mid | narrowest range of last 7 days (NR7); trend up (above 20 and 50-day averages) |
+| BANKINDIA | BUY above | 166.06 | 162.28 | 171.73 | 1.5 | 50 | Mid | narrowest range of last 7 days (NR7); trend up (above 20 and 50-day averages) |
+| BLUESTARCO | BUY above | 1760.84 | 1729.3 | 1808.16 | 1.5 | 50 | Mid | narrowest range of last 7 days (NR7); trend up (above 20 and 50-day averages) |
+| COFORGE | BUY above | 2092.39 | 2039.6 | 2171.57 | 1.5 | 50 | Mid | narrowest range of last 7 days (NR7); trend up (above 20 and 50-day averages) |
+| GLENMARK | BUY above | 2938.66 | 2887.6 | 3015.25 | 1.5 | 50 | Mid | narrowest range of last 7 days (NR7); trend up (above 20 and 50-day averages) |
+| IOB | SELL below | 30.57 | 31.18 | 29.65 | 1.51 | 50 | Mid | narrowest range of last 7 days (NR7); trend down (below 20 and 50-day averages) |
+| MOTILALOFS | BUY above | 1233.99 | 1207.0 | 1274.47 | 1.5 | 50 | Mid | narrowest range of last 7 days (NR7); trend up (above 20 and 50-day averages) |
+| NTPCGREEN | SELL below | 81.44 | 82.08 | 80.49 | 1.48 | 50 | Mid | narrowest range of last 7 days (NR7); trend down (below 20 and 50-day averages) |
+| NH | BUY above | 1997.25 | 1961.1 | 2051.47 | 1.5 | 50 | Mid | narrowest range of last 7 days (NR7); trend up (above 20 and 50-day averages) |
+| SAIL | SELL below | 159.64 | 162.7 | 155.05 | 1.5 | 50 | Mid | narrowest range of last 7 days (NR7); trend down (below 20 and 50-day averages) |
+| SUNDARMFIN | SELL below | 4145.7 | 4249.9 | 3989.4 | 1.5 | 50 | Mid | narrowest range of last 7 days (NR7); trend down (below 20 and 50-day averages) |
