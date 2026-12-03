@@ -714,16 +714,16 @@
   ]
  },
  "morning": {
-  "day": "2026-12-02",
-  "generated": "2026-12-02T10:00+05:30",
+  "day": "2026-12-03",
+  "generated": "2026-12-03T10:00+05:30",
   "setups": [
    {
-    "symbol": "BAJAJHFL",
+    "symbol": "FEDERALBNK",
     "action": "SELL",
-    "entry": 79.88,
-    "stop": 80.19,
-    "target": 79.41,
-    "score": 80,
+    "entry": 351.1,
+    "stop": 356.73,
+    "target": 342.65,
+    "score": 60,
     "cap": "Mid",
     "reasons": [
      "broke below 9:15-10:00 low",
@@ -732,78 +732,21 @@
     ]
    },
    {
-    "symbol": "BAJAJFINSV",
-    "action": "SELL",
-    "entry": 1814.5,
-    "stop": 1837.03,
-    "target": 1780.71,
-    "score": 70,
-    "cap": "Large",
-    "reasons": [
-     "gap +0.8%",
-     "broke below 9:15-10:00 low",
-     "below VWAP",
-     "daily trend down"
-    ]
-   },
-   {
-    "symbol": "HEXT",
-    "action": "SELL",
-    "entry": 474.55,
-    "stop": 482.01,
-    "target": 463.36,
-    "score": 70,
+    "symbol": "ICICIGI",
+    "action": "BUY",
+    "entry": 1682.6,
+    "stop": 1666.2,
+    "target": 1707.2,
+    "score": 60,
     "cap": "Mid",
     "reasons": [
-     "broke below 9:15-10:00 low",
-     "below VWAP",
-     "daily trend down"
-    ]
-   },
-   {
-    "symbol": "NLCINDIA",
-    "action": "SELL",
-    "entry": 232.1,
-    "stop": 235.44,
-    "target": 227.09,
-    "score": 70,
-    "cap": "Mid",
-    "reasons": [
-     "broke below 9:15-10:00 low",
-     "below VWAP",
-     "daily trend down"
-    ]
-   },
-   {
-    "symbol": "NMDC",
-    "action": "SELL",
-    "entry": 68.33,
-    "stop": 69.14,
-    "target": 67.12,
-    "score": 70,
-    "cap": "Mid",
-    "reasons": [
-     "gap +0.6%",
-     "broke below 9:15-10:00 low",
-     "below VWAP",
-     "daily trend down"
-    ]
-   },
-   {
-    "symbol": "PIRAMALFIN",
-    "action": "SELL",
-    "entry": 1847.0,
-    "stop": 1881.99,
-    "target": 1794.52,
-    "score": 70,
-    "cap": "Mid",
-    "reasons": [
-     "broke below 9:15-10:00 low",
-     "below VWAP",
-     "daily trend down"
+     "gap -2.8%",
+     "broke above 9:15-10:00 high",
+     "above VWAP",
+     "daily trend up"
     ]
    }
   ],
-  "mood": "Bearish"
+  "mood": "Mixed"
  }
 }
