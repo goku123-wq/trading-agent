@@ -288,15 +288,6 @@
     "target": 261.38
   },
   {
-    "entry": 208.3,
-    "opened": "2026-11-26",
-    "side": "LONG",
-    "source": "report",
-    "stop": 196.36,
-    "symbol": "ADANIPOWER",
-    "target": 232.17
-  },
-  {
     "entry": 734.15,
     "opened": "2026-11-30",
     "side": "LONG",
@@ -349,5 +340,14 @@
     "stop": 4167.99,
     "symbol": "TVSMOTOR",
     "target": 4956.42
+  },
+  {
+    "entry": 1091.1,
+    "opened": "2026-12-03",
+    "side": "LONG",
+    "source": "report",
+    "stop": 1000.16,
+    "symbol": "BAJFINANCE",
+    "target": 1272.97
   }
 ]
