@@ -832,16 +832,16 @@
   ]
  },
  "morning": {
-  "day": "2026-12-03",
-  "generated": "2026-12-03T10:00+05:30",
+  "day": "2026-12-04",
+  "generated": "2026-12-04T10:01+05:30",
   "setups": [
    {
-    "symbol": "FEDERALBNK",
+    "symbol": "ATGL",
     "action": "SELL",
-    "entry": 351.1,
-    "stop": 356.73,
-    "target": 342.65,
-    "score": 60,
+    "entry": 545.0,
+    "stop": 549.95,
+    "target": 537.57,
+    "score": 80,
     "cap": "Mid",
     "reasons": [
      "broke below 9:15-10:00 low",
@@ -850,21 +850,20 @@
     ]
    },
    {
-    "symbol": "ICICIGI",
-    "action": "BUY",
-    "entry": 1682.6,
-    "stop": 1666.2,
-    "target": 1707.2,
-    "score": 60,
+    "symbol": "GODREJPROP",
+    "action": "SELL",
+    "entry": 1811.1,
+    "stop": 1846.0,
+    "target": 1758.75,
+    "score": 80,
     "cap": "Mid",
     "reasons": [
-     "gap -2.8%",
-     "broke above 9:15-10:00 high",
-     "above VWAP",
-     "daily trend up"
+     "broke below 9:15-10:00 low",
+     "below VWAP",
+     "daily trend down"
     ]
    }
   ],
-  "mood": "Mixed"
+  "mood": "Bearish"
  }
 }
