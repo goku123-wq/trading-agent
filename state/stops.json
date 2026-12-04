@@ -27,15 +27,6 @@
     "target": 1397.06
   },
   {
-    "entry": 169.8,
-    "opened": "2026-10-26",
-    "side": "LONG",
-    "source": "report",
-    "stop": 157.46,
-    "symbol": "SAIL",
-    "target": 194.47
-  },
-  {
     "entry": 1091.5,
     "opened": "2026-10-28",
     "side": "LONG",
@@ -88,15 +79,6 @@
     "stop": 2545.96,
     "symbol": "ADANIENT",
     "target": 3035.68
-  },
-  {
-    "entry": 2063.0,
-    "opened": "2026-11-04",
-    "side": "LONG",
-    "source": "report",
-    "stop": 1942.71,
-    "symbol": "HYUNDAI",
-    "target": 2303.57
   },
   {
     "entry": 429.05,
@@ -349,5 +331,50 @@
     "stop": 1000.16,
     "symbol": "BAJFINANCE",
     "target": 1272.97
+  },
+  {
+    "entry": 208.97,
+    "opened": "2026-12-04",
+    "side": "LONG",
+    "source": "report",
+    "stop": 185.76,
+    "symbol": "UNIONBANK",
+    "target": 255.4
+  },
+  {
+    "entry": 2546.0,
+    "opened": "2026-12-04",
+    "side": "LONG",
+    "source": "report",
+    "stop": 2323.81,
+    "symbol": "TCS",
+    "target": 2990.37
+  },
+  {
+    "entry": 913.9,
+    "opened": "2026-12-04",
+    "side": "LONG",
+    "source": "report",
+    "stop": 837.52,
+    "symbol": "TECHM",
+    "target": 1066.65
+  },
+  {
+    "entry": 604.0,
+    "opened": "2026-12-04",
+    "side": "LONG",
+    "source": "report",
+    "stop": 542.43,
+    "symbol": "LICHSGFIN",
+    "target": 727.13
+  },
+  {
+    "entry": 355.9,
+    "opened": "2026-12-04",
+    "side": "LONG",
+    "source": "report",
+    "stop": 334.3,
+    "symbol": "FEDERALBNK",
+    "target": 399.1
   }
 ]
