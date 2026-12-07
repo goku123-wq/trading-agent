@@ -684,16 +684,75 @@
   ]
  },
  "morning": {
-  "day": "2026-12-04",
-  "generated": "2026-12-04T10:01+05:30",
+  "day": "2026-12-07",
+  "generated": "2026-12-07T10:00+05:30",
   "setups": [
    {
-    "symbol": "ATGL",
+    "symbol": "ADANIENSOL",
     "action": "SELL",
-    "entry": 545.0,
-    "stop": 549.95,
-    "target": 537.57,
-    "score": 80,
+    "entry": 1345.0,
+    "stop": 1363.5,
+    "target": 1317.25,
+    "score": 70,
+    "cap": "Large",
+    "reasons": [
+     "gap -0.6%",
+     "broke below 9:15-10:00 low",
+     "below VWAP",
+     "daily trend down"
+    ]
+   },
+   {
+    "symbol": "CHOLAFIN",
+    "action": "SELL",
+    "entry": 1716.1,
+    "stop": 1744.51,
+    "target": 1673.48,
+    "score": 70,
+    "cap": "Large",
+    "reasons": [
+     "gap -0.6%",
+     "broke below 9:15-10:00 low",
+     "below VWAP",
+     "daily trend down"
+    ]
+   },
+   {
+    "symbol": "AIIL",
+    "action": "BUY",
+    "entry": 563.3,
+    "stop": 555.55,
+    "target": 574.93,
+    "score": 70,
+    "cap": "Mid",
+    "reasons": [
+     "broke above 9:15-10:00 high",
+     "above VWAP",
+     "daily trend up"
+    ]
+   },
+   {
+    "symbol": "COFORGE",
+    "action": "BUY",
+    "entry": 2212.8,
+    "stop": 2173.71,
+    "target": 2271.44,
+    "score": 70,
+    "cap": "Mid",
+    "reasons": [
+     "gap +1.3%",
+     "broke above 9:15-10:00 high",
+     "above VWAP",
+     "daily trend up"
+    ]
+   },
+   {
+    "symbol": "EXIDEIND",
+    "action": "SELL",
+    "entry": 369.25,
+    "stop": 374.95,
+    "target": 360.7,
+    "score": 70,
     "cap": "Mid",
     "reasons": [
      "broke below 9:15-10:00 low",
@@ -702,12 +761,209 @@
     ]
    },
    {
-    "symbol": "GODREJPROP",
+    "symbol": "LTF",
     "action": "SELL",
-    "entry": 1811.1,
-    "stop": 1846.0,
-    "target": 1758.75,
-    "score": 80,
+    "entry": 259.8,
+    "stop": 263.58,
+    "target": 254.13,
+    "score": 70,
+    "cap": "Mid",
+    "reasons": [
+     "gap -0.7%",
+     "broke below 9:15-10:00 low",
+     "below VWAP",
+     "daily trend down"
+    ]
+   },
+   {
+    "symbol": "LAURUSLABS",
+    "action": "BUY",
+    "entry": 2659.3,
+    "stop": 2613.32,
+    "target": 2728.28,
+    "score": 70,
+    "cap": "Mid",
+    "reasons": [
+     "broke above 9:15-10:00 high",
+     "above VWAP",
+     "daily trend up"
+    ]
+   },
+   {
+    "symbol": "M&MFIN",
+    "action": "SELL",
+    "entry": 272.5,
+    "stop": 277.11,
+    "target": 265.59,
+    "score": 70,
+    "cap": "Mid",
+    "reasons": [
+     "broke below 9:15-10:00 low",
+     "below VWAP",
+     "daily trend down"
+    ]
+   },
+   {
+    "symbol": "PREMIERENE",
+    "action": "SELL",
+    "entry": 810.95,
+    "stop": 817.6,
+    "target": 800.98,
+    "score": 70,
+    "cap": "Mid",
+    "reasons": [
+     "broke below 9:15-10:00 low",
+     "below VWAP",
+     "daily trend down"
+    ]
+   },
+   {
+    "symbol": "SUNDARMFIN",
+    "action": "SELL",
+    "entry": 4120.3,
+    "stop": 4153.0,
+    "target": 4071.25,
+    "score": 70,
+    "cap": "Mid",
+    "reasons": [
+     "broke below 9:15-10:00 low",
+     "below VWAP",
+     "daily trend down"
+    ]
+   },
+   {
+    "symbol": "BAJFINANCE",
+    "action": "SELL",
+    "entry": 1057.3,
+    "stop": 1070.3,
+    "target": 1037.8,
+    "score": 60,
+    "cap": "Large",
+    "reasons": [
+     "broke below 9:15-10:00 low",
+     "below VWAP",
+     "daily trend down"
+    ]
+   },
+   {
+    "symbol": "EICHERMOT",
+    "action": "BUY",
+    "entry": 8148.5,
+    "stop": 8040.22,
+    "target": 8310.91,
+    "score": 60,
+    "cap": "Large",
+    "reasons": [
+     "broke above 9:15-10:00 high",
+     "above VWAP",
+     "daily trend up"
+    ]
+   },
+   {
+    "symbol": "PFC",
+    "action": "SELL",
+    "entry": 321.55,
+    "stop": 324.2,
+    "target": 317.57,
+    "score": 60,
+    "cap": "Large",
+    "reasons": [
+     "broke below 9:15-10:00 low",
+     "below VWAP",
+     "daily trend down"
+    ]
+   },
+   {
+    "symbol": "TATAPOWER",
+    "action": "SELL",
+    "entry": 323.4,
+    "stop": 325.6,
+    "target": 320.1,
+    "score": 60,
+    "cap": "Large",
+    "reasons": [
+     "broke below 9:15-10:00 low",
+     "below VWAP",
+     "daily trend down"
+    ]
+   },
+   {
+    "symbol": "APLAPOLLO",
+    "action": "SELL",
+    "entry": 1580.5,
+    "stop": 1592.4,
+    "target": 1562.65,
+    "score": 60,
+    "cap": "Mid",
+    "reasons": [
+     "broke below 9:15-10:00 low",
+     "below VWAP",
+     "daily trend down"
+    ]
+   },
+   {
+    "symbol": "BIOCON",
+    "action": "BUY",
+    "entry": 382.8,
+    "stop": 377.15,
+    "target": 391.27,
+    "score": 60,
+    "cap": "Mid",
+    "reasons": [
+     "broke above 9:15-10:00 high",
+     "above VWAP",
+     "daily trend up"
+    ]
+   },
+   {
+    "symbol": "DIXON",
+    "action": "SELL",
+    "entry": 12702.0,
+    "stop": 12946.79,
+    "target": 12334.81,
+    "score": 60,
+    "cap": "Mid",
+    "reasons": [
+     "broke below 9:15-10:00 low",
+     "below VWAP",
+     "daily trend down"
+    ]
+   },
+   {
+    "symbol": "GMRAIRPORT",
+    "action": "SELL",
+    "entry": 98.81,
+    "stop": 100.16,
+    "target": 96.79,
+    "score": 60,
+    "cap": "Mid",
+    "reasons": [
+     "broke below 9:15-10:00 low",
+     "below VWAP",
+     "daily trend down"
+    ]
+   },
+   {
+    "symbol": "JSWENERGY",
+    "action": "SELL",
+    "entry": 487.35,
+    "stop": 492.2,
+    "target": 480.07,
+    "score": 60,
+    "cap": "Mid",
+    "reasons": [
+     "broke below 9:15-10:00 low",
+     "below VWAP",
+     "daily trend down"
+    ]
+   },
+   {
+    "symbol": "KEI",
+    "action": "SELL",
+    "entry": 3632.4,
+    "stop": 3694.7,
+    "target": 3538.95,
+    "score": 60,
     "cap": "Mid",
     "reasons": [
      "broke below 9:15-10:00 low",
@@ -716,6 +972,6 @@
     ]
    }
   ],
-  "mood": "Bearish"
+  "mood": "Mixed"
  }
 }
