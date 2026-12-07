@@ -54,15 +54,6 @@
     "target": 176.84
   },
   {
-    "entry": 1387.0,
-    "opened": "2026-11-02",
-    "side": "LONG",
-    "source": "report",
-    "stop": 1330.01,
-    "symbol": "CIPLA",
-    "target": 1500.99
-  },
-  {
     "entry": 1510.9,
     "opened": "2026-11-03",
     "side": "LONG",
@@ -225,15 +216,6 @@
     "target": 3052.34
   },
   {
-    "entry": 1344.4,
-    "opened": "2026-11-20",
-    "side": "LONG",
-    "source": "report",
-    "stop": 1269.51,
-    "symbol": "HCLTECH",
-    "target": 1494.18
-  },
-  {
     "entry": 2086.7,
     "opened": "2026-11-20",
     "side": "LONG",
@@ -376,5 +358,32 @@
     "stop": 334.3,
     "symbol": "FEDERALBNK",
     "target": 399.1
+  },
+  {
+    "entry": 5580.0,
+    "opened": "2026-12-07",
+    "side": "LONG",
+    "source": "report",
+    "stop": 5067.16,
+    "symbol": "INDIGO",
+    "target": 6605.67
+  },
+  {
+    "entry": 8110.0,
+    "opened": "2026-12-07",
+    "side": "LONG",
+    "source": "report",
+    "stop": 7393.74,
+    "symbol": "EICHERMOT",
+    "target": 9542.53
+  },
+  {
+    "entry": 564.1,
+    "opened": "2026-12-07",
+    "side": "LONG",
+    "source": "report",
+    "stop": 530.36,
+    "symbol": "AIIL",
+    "target": 631.59
   }
 ]
