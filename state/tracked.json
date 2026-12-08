@@ -385,5 +385,32 @@
     "stop": 530.36,
     "symbol": "AIIL",
     "target": 631.59
+  },
+  {
+    "entry": 1759.5,
+    "opened": "2026-12-08",
+    "side": "LONG",
+    "source": "report",
+    "stop": 1659.02,
+    "symbol": "CHOLAFIN",
+    "target": 1960.45
+  },
+  {
+    "entry": 12307.0,
+    "opened": "2026-12-08",
+    "side": "LONG",
+    "source": "report",
+    "stop": 11468.77,
+    "symbol": "ULTRACEMCO",
+    "target": 13983.45
+  },
+  {
+    "entry": 4718.0,
+    "opened": "2026-12-08",
+    "side": "LONG",
+    "source": "report",
+    "stop": 4416.64,
+    "symbol": "RADICO",
+    "target": 5320.71
   }
 ]
