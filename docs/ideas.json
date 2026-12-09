@@ -790,59 +790,15 @@
   ]
  },
  "morning": {
-  "day": "2026-12-08",
-  "generated": "2026-12-08T10:00+05:30",
+  "day": "2026-12-09",
+  "generated": "2026-12-09T10:00+05:30",
   "setups": [
    {
-    "symbol": "NESTLEIND",
+    "symbol": "BANKINDIA",
     "action": "BUY",
-    "entry": 1324.9,
-    "stop": 1309.01,
-    "target": 1348.73,
-    "score": 80,
-    "cap": "Large",
-    "reasons": [
-     "gap +1.2%",
-     "broke above 9:15-10:00 high",
-     "above VWAP",
-     "daily trend up"
-    ]
-   },
-   {
-    "symbol": "DLF",
-    "action": "BUY",
-    "entry": 799.5,
-    "stop": 788.52,
-    "target": 815.97,
-    "score": 70,
-    "cap": "Large",
-    "reasons": [
-     "gap -1.6%",
-     "broke above 9:15-10:00 high",
-     "above VWAP",
-     "daily trend up"
-    ]
-   },
-   {
-    "symbol": "INFY",
-    "action": "BUY",
-    "entry": 1229.8,
-    "stop": 1209.51,
-    "target": 1260.24,
-    "score": 70,
-    "cap": "Large",
-    "reasons": [
-     "broke above 9:15-10:00 high",
-     "above VWAP",
-     "daily trend up"
-    ]
-   },
-   {
-    "symbol": "PATANJALI",
-    "action": "BUY",
-    "entry": 402.25,
-    "stop": 399.55,
-    "target": 406.3,
+    "entry": 181.38,
+    "stop": 178.07,
+    "target": 186.35,
     "score": 70,
     "cap": "Mid",
     "reasons": [
@@ -850,8 +806,81 @@
      "above VWAP",
      "daily trend up"
     ]
+   },
+   {
+    "symbol": "SUPREMEIND",
+    "action": "SELL",
+    "entry": 3134.2,
+    "stop": 3157.9,
+    "target": 3098.65,
+    "score": 70,
+    "cap": "Mid",
+    "reasons": [
+     "gap -0.8%",
+     "broke below 9:15-10:00 low",
+     "below VWAP",
+     "daily trend down"
+    ]
+   },
+   {
+    "symbol": "IOC",
+    "action": "BUY",
+    "entry": 147.7,
+    "stop": 147.05,
+    "target": 148.67,
+    "score": 60,
+    "cap": "Large",
+    "reasons": [
+     "broke above 9:15-10:00 high",
+     "above VWAP",
+     "daily trend up"
+    ]
+   },
+   {
+    "symbol": "MOTHERSON",
+    "action": "BUY",
+    "entry": 166.16,
+    "stop": 163.99,
+    "target": 169.42,
+    "score": 60,
+    "cap": "Large",
+    "reasons": [
+     "broke above 9:15-10:00 high",
+     "above VWAP",
+     "daily trend up"
+    ]
+   },
+   {
+    "symbol": "ENRIN",
+    "action": "BUY",
+    "entry": 3363.2,
+    "stop": 3289.35,
+    "target": 3473.98,
+    "score": 60,
+    "cap": "Large",
+    "reasons": [
+     "gap -1.9%",
+     "broke above 9:15-10:00 high",
+     "above VWAP",
+     "daily trend up"
+    ]
+   },
+   {
+    "symbol": "NAUKRI",
+    "action": "BUY",
+    "entry": 1226.3,
+    "stop": 1209.4,
+    "target": 1251.65,
+    "score": 60,
+    "cap": "Mid",
+    "reasons": [
+     "gap -1.4%",
+     "broke above 9:15-10:00 high",
+     "above VWAP",
+     "daily trend up"
+    ]
    }
   ],
-  "mood": "Bullish"
+  "mood": "Mixed"
  }
 }
