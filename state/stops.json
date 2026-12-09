@@ -27,15 +27,6 @@
     "target": 1397.06
   },
   {
-    "entry": 1091.5,
-    "opened": "2026-10-28",
-    "side": "LONG",
-    "source": "report",
-    "stop": 1009.54,
-    "symbol": "KPRMILL",
-    "target": 1255.43
-  },
-  {
     "entry": 1365.0,
     "opened": "2026-10-29",
     "side": "LONG",
@@ -61,15 +52,6 @@
     "stop": 1432.17,
     "symbol": "PIDILITIND",
     "target": 1668.37
-  },
-  {
-    "entry": 2709.2,
-    "opened": "2026-11-04",
-    "side": "LONG",
-    "source": "report",
-    "stop": 2545.96,
-    "symbol": "ADANIENT",
-    "target": 3035.68
   },
   {
     "entry": 429.05,
