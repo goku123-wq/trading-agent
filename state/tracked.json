@@ -394,5 +394,23 @@
     "stop": 4416.64,
     "symbol": "RADICO",
     "target": 5320.71
+  },
+  {
+    "entry": 11833.0,
+    "opened": "2026-12-10",
+    "side": "LONG",
+    "source": "report",
+    "stop": 10936.68,
+    "symbol": "BAJAJHLDNG",
+    "target": 13625.64
+  },
+  {
+    "entry": 2260.0,
+    "opened": "2026-12-10",
+    "side": "LONG",
+    "source": "report",
+    "stop": 2029.02,
+    "symbol": "PHOENIXLTD",
+    "target": 2721.97
   }
 ]
