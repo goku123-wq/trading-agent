@@ -633,94 +633,78 @@
   ]
  },
  "morning": {
-  "day": "2026-12-09",
-  "generated": "2026-12-09T10:00+05:30",
+  "day": "2026-12-10",
+  "generated": "2026-12-10T10:00+05:30",
   "setups": [
    {
-    "symbol": "BANKINDIA",
-    "action": "BUY",
-    "entry": 181.38,
-    "stop": 178.07,
-    "target": 186.35,
-    "score": 70,
-    "cap": "Mid",
-    "reasons": [
-     "broke above 9:15-10:00 high",
-     "above VWAP",
-     "daily trend up"
-    ]
-   },
-   {
-    "symbol": "SUPREMEIND",
+    "symbol": "RELIANCE",
     "action": "SELL",
-    "entry": 3134.2,
-    "stop": 3157.9,
-    "target": 3098.65,
+    "entry": 1310.6,
+    "stop": 1322.0,
+    "target": 1293.5,
     "score": 70,
-    "cap": "Mid",
+    "cap": "Large",
     "reasons": [
-     "gap -0.8%",
      "broke below 9:15-10:00 low",
      "below VWAP",
      "daily trend down"
     ]
    },
    {
-    "symbol": "IOC",
-    "action": "BUY",
-    "entry": 147.7,
-    "stop": 147.05,
-    "target": 148.67,
-    "score": 60,
+    "symbol": "TATASTEEL",
+    "action": "SELL",
+    "entry": 162.5,
+    "stop": 163.95,
+    "target": 160.33,
+    "score": 70,
     "cap": "Large",
     "reasons": [
-     "broke above 9:15-10:00 high",
-     "above VWAP",
-     "daily trend up"
+     "broke below 9:15-10:00 low",
+     "below VWAP",
+     "daily trend down"
     ]
    },
    {
-    "symbol": "MOTHERSON",
-    "action": "BUY",
-    "entry": 166.16,
-    "stop": 163.99,
-    "target": 169.42,
+    "symbol": "IRFC",
+    "action": "SELL",
+    "entry": 79.34,
+    "stop": 80.65,
+    "target": 77.38,
     "score": 60,
     "cap": "Large",
     "reasons": [
-     "broke above 9:15-10:00 high",
-     "above VWAP",
-     "daily trend up"
+     "broke below 9:15-10:00 low",
+     "below VWAP",
+     "daily trend down"
     ]
    },
    {
-    "symbol": "ENRIN",
+    "symbol": "PHOENIXLTD",
     "action": "BUY",
-    "entry": 3363.2,
-    "stop": 3289.35,
-    "target": 3473.98,
-    "score": 60,
-    "cap": "Large",
-    "reasons": [
-     "gap -1.9%",
-     "broke above 9:15-10:00 high",
-     "above VWAP",
-     "daily trend up"
-    ]
-   },
-   {
-    "symbol": "NAUKRI",
-    "action": "BUY",
-    "entry": 1226.3,
-    "stop": 1209.4,
-    "target": 1251.65,
+    "entry": 2286.5,
+    "stop": 2244.91,
+    "target": 2348.89,
     "score": 60,
     "cap": "Mid",
     "reasons": [
-     "gap -1.4%",
+     "gap -1.2%",
      "broke above 9:15-10:00 high",
      "above VWAP",
      "daily trend up"
+    ]
+   },
+   {
+    "symbol": "PIRAMALFIN",
+    "action": "SELL",
+    "entry": 1832.1,
+    "stop": 1861.59,
+    "target": 1787.87,
+    "score": 60,
+    "cap": "Mid",
+    "reasons": [
+     "broke below 9:15-10:00 low",
+     "below VWAP",
+     "daily trend down"
     ]
    }
   ],
