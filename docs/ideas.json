@@ -545,75 +545,19 @@
   ]
  },
  "morning": {
-  "day": "2026-12-10",
-  "generated": "2026-12-10T10:00+05:30",
+  "day": "2026-12-11",
+  "generated": "2026-12-11T10:00+05:30",
   "setups": [
    {
-    "symbol": "RELIANCE",
+    "symbol": "FEDERALBNK",
     "action": "SELL",
-    "entry": 1310.6,
-    "stop": 1322.0,
-    "target": 1293.5,
+    "entry": 343.45,
+    "stop": 347.93,
+    "target": 336.73,
     "score": 70,
-    "cap": "Large",
-    "reasons": [
-     "broke below 9:15-10:00 low",
-     "below VWAP",
-     "daily trend down"
-    ]
-   },
-   {
-    "symbol": "TATASTEEL",
-    "action": "SELL",
-    "entry": 162.5,
-    "stop": 163.95,
-    "target": 160.33,
-    "score": 70,
-    "cap": "Large",
-    "reasons": [
-     "broke below 9:15-10:00 low",
-     "below VWAP",
-     "daily trend down"
-    ]
-   },
-   {
-    "symbol": "IRFC",
-    "action": "SELL",
-    "entry": 79.34,
-    "stop": 80.65,
-    "target": 77.38,
-    "score": 60,
-    "cap": "Large",
-    "reasons": [
-     "broke below 9:15-10:00 low",
-     "below VWAP",
-     "daily trend down"
-    ]
-   },
-   {
-    "symbol": "PHOENIXLTD",
-    "action": "BUY",
-    "entry": 2286.5,
-    "stop": 2244.91,
-    "target": 2348.89,
-    "score": 60,
     "cap": "Mid",
     "reasons": [
-     "gap -1.2%",
-     "broke above 9:15-10:00 high",
-     "above VWAP",
-     "daily trend up"
-    ]
-   },
-   {
-    "symbol": "PIRAMALFIN",
-    "action": "SELL",
-    "entry": 1832.1,
-    "stop": 1861.59,
-    "target": 1787.87,
-    "score": 60,
-    "cap": "Mid",
-    "reasons": [
+     "gap -1.1%",
      "broke below 9:15-10:00 low",
      "below VWAP",
      "daily trend down"
