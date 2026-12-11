@@ -360,15 +360,6 @@
     "target": 9542.53
   },
   {
-    "entry": 564.1,
-    "opened": "2026-12-07",
-    "side": "LONG",
-    "source": "report",
-    "stop": 530.36,
-    "symbol": "AIIL",
-    "target": 631.59
-  },
-  {
     "entry": 1759.5,
     "opened": "2026-12-08",
     "side": "LONG",
@@ -412,5 +403,32 @@
     "stop": 2029.02,
     "symbol": "PHOENIXLTD",
     "target": 2721.97
+  },
+  {
+    "entry": 10450.0,
+    "opened": "2026-12-11",
+    "side": "LONG",
+    "source": "report",
+    "stop": 9931.22,
+    "symbol": "BAJAJ-AUTO",
+    "target": 11487.56
+  },
+  {
+    "entry": 798.8,
+    "opened": "2026-12-11",
+    "side": "LONG",
+    "source": "report",
+    "stop": 716.69,
+    "symbol": "DLF",
+    "target": 963.03
+  },
+  {
+    "entry": 2744.4,
+    "opened": "2026-12-11",
+    "side": "LONG",
+    "source": "report",
+    "stop": 2517.76,
+    "symbol": "MANKIND",
+    "target": 3197.68
   }
 ]
