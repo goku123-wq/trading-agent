@@ -430,5 +430,14 @@
     "stop": 2517.76,
     "symbol": "MANKIND",
     "target": 3197.68
+  },
+  {
+    "entry": 1795.0,
+    "opened": "2026-12-14",
+    "side": "LONG",
+    "source": "report",
+    "stop": 1565.31,
+    "symbol": "PRESTIGE",
+    "target": 2254.37
   }
 ]
