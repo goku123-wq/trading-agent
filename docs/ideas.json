@@ -871,19 +871,119 @@
   ]
  },
  "morning": {
-  "day": "2026-12-11",
-  "generated": "2026-12-11T10:00+05:30",
+  "day": "2026-12-14",
+  "generated": "2026-12-14T10:00+05:30",
   "setups": [
    {
-    "symbol": "FEDERALBNK",
+    "symbol": "TMCV",
     "action": "SELL",
-    "entry": 343.45,
-    "stop": 347.93,
-    "target": 336.73,
+    "entry": 419.0,
+    "stop": 425.05,
+    "target": 409.93,
     "score": 70,
+    "cap": "Large",
+    "reasons": [
+     "broke below 9:15-10:00 low",
+     "below VWAP",
+     "daily trend down"
+    ]
+   },
+   {
+    "symbol": "IRFC",
+    "action": "SELL",
+    "entry": 78.69,
+    "stop": 80.05,
+    "target": 76.65,
+    "score": 60,
+    "cap": "Large",
+    "reasons": [
+     "gap +1.1%",
+     "broke below 9:15-10:00 low",
+     "below VWAP",
+     "daily trend down"
+    ]
+   },
+   {
+    "symbol": "SHRIRAMFIN",
+    "action": "SELL",
+    "entry": 904.7,
+    "stop": 913.9,
+    "target": 890.9,
+    "score": 60,
+    "cap": "Large",
+    "reasons": [
+     "broke below 9:15-10:00 low",
+     "below VWAP",
+     "daily trend down"
+    ]
+   },
+   {
+    "symbol": "ATGL",
+    "action": "SELL",
+    "entry": 536.5,
+    "stop": 541.86,
+    "target": 528.46,
+    "score": 60,
     "cap": "Mid",
     "reasons": [
-     "gap -1.1%",
+     "gap +0.8%",
+     "broke below 9:15-10:00 low",
+     "below VWAP",
+     "daily trend down"
+    ]
+   },
+   {
+    "symbol": "ICICIGI",
+    "action": "SELL",
+    "entry": 1681.0,
+    "stop": 1694.9,
+    "target": 1660.15,
+    "score": 60,
+    "cap": "Mid",
+    "reasons": [
+     "broke below 9:15-10:00 low",
+     "below VWAP",
+     "daily trend down"
+    ]
+   },
+   {
+    "symbol": "PREMIERENE",
+    "action": "SELL",
+    "entry": 810.3,
+    "stop": 820.0,
+    "target": 795.75,
+    "score": 60,
+    "cap": "Mid",
+    "reasons": [
+     "broke below 9:15-10:00 low",
+     "below VWAP",
+     "daily trend down"
+    ]
+   },
+   {
+    "symbol": "RVNL",
+    "action": "SELL",
+    "entry": 185.26,
+    "stop": 187.94,
+    "target": 181.24,
+    "score": 60,
+    "cap": "Mid",
+    "reasons": [
+     "gap +0.7%",
+     "broke below 9:15-10:00 low",
+     "below VWAP",
+     "daily trend down"
+    ]
+   },
+   {
+    "symbol": "VMM",
+    "action": "SELL",
+    "entry": 81.07,
+    "stop": 82.56,
+    "target": 78.83,
+    "score": 60,
+    "cap": "Mid",
+    "reasons": [
      "broke below 9:15-10:00 low",
      "below VWAP",
      "daily trend down"
