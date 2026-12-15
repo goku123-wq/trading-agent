@@ -597,15 +597,15 @@
   ]
  },
  "morning": {
-  "day": "2026-12-14",
-  "generated": "2026-12-14T10:00+05:30",
+  "day": "2026-12-15",
+  "generated": "2026-12-15T10:00+05:30",
   "setups": [
    {
-    "symbol": "TMCV",
+    "symbol": "MUTHOOTFIN",
     "action": "SELL",
-    "entry": 419.0,
-    "stop": 425.05,
-    "target": 409.93,
+    "entry": 2452.9,
+    "stop": 2480.7,
+    "target": 2411.2,
     "score": 70,
     "cap": "Large",
     "reasons": [
@@ -615,29 +615,30 @@
     ]
    },
    {
-    "symbol": "IRFC",
+    "symbol": "HAVELLS",
     "action": "SELL",
-    "entry": 78.69,
-    "stop": 80.05,
-    "target": 76.65,
-    "score": 60,
-    "cap": "Large",
+    "entry": 1091.8,
+    "stop": 1102.2,
+    "target": 1076.2,
+    "score": 70,
+    "cap": "Mid",
     "reasons": [
-     "gap +1.1%",
+     "gap -0.6%",
      "broke below 9:15-10:00 low",
      "below VWAP",
      "daily trend down"
     ]
    },
    {
-    "symbol": "SHRIRAMFIN",
+    "symbol": "MAZDOCK",
     "action": "SELL",
-    "entry": 904.7,
-    "stop": 913.9,
-    "target": 890.9,
+    "entry": 1874.2,
+    "stop": 1901.39,
+    "target": 1833.42,
     "score": 60,
     "cap": "Large",
     "reasons": [
+     "gap +0.6%",
      "broke below 9:15-10:00 low",
      "below VWAP",
      "daily trend down"
@@ -646,24 +647,9 @@
    {
     "symbol": "ATGL",
     "action": "SELL",
-    "entry": 536.5,
-    "stop": 541.86,
-    "target": 528.46,
-    "score": 60,
-    "cap": "Mid",
-    "reasons": [
-     "gap +0.8%",
-     "broke below 9:15-10:00 low",
-     "below VWAP",
-     "daily trend down"
-    ]
-   },
-   {
-    "symbol": "ICICIGI",
-    "action": "SELL",
-    "entry": 1681.0,
-    "stop": 1694.9,
-    "target": 1660.15,
+    "entry": 529.45,
+    "stop": 534.69,
+    "target": 521.59,
     "score": 60,
     "cap": "Mid",
     "reasons": [
@@ -673,11 +659,11 @@
     ]
    },
    {
-    "symbol": "PREMIERENE",
+    "symbol": "IRCTC",
     "action": "SELL",
-    "entry": 810.3,
-    "stop": 820.0,
-    "target": 795.75,
+    "entry": 436.5,
+    "stop": 439.51,
+    "target": 431.99,
     "score": 60,
     "cap": "Mid",
     "reasons": [
@@ -687,29 +673,15 @@
     ]
    },
    {
-    "symbol": "RVNL",
+    "symbol": "PAGEIND",
     "action": "SELL",
-    "entry": 185.26,
-    "stop": 187.94,
-    "target": 181.24,
+    "entry": 31520.0,
+    "stop": 31857.84,
+    "target": 31013.24,
     "score": 60,
     "cap": "Mid",
     "reasons": [
-     "gap +0.7%",
-     "broke below 9:15-10:00 low",
-     "below VWAP",
-     "daily trend down"
-    ]
-   },
-   {
-    "symbol": "VMM",
-    "action": "SELL",
-    "entry": 81.07,
-    "stop": 82.56,
-    "target": 78.83,
-    "score": 60,
-    "cap": "Mid",
-    "reasons": [
+     "gap +1.2%",
      "broke below 9:15-10:00 low",
      "below VWAP",
      "daily trend down"
