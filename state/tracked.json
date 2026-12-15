@@ -171,15 +171,6 @@
     "target": 2921.84
   },
   {
-    "entry": 1871.5,
-    "opened": "2026-11-18",
-    "side": "LONG",
-    "source": "report",
-    "stop": 1787.93,
-    "symbol": "SUNPHARMA",
-    "target": 2038.63
-  },
-  {
     "entry": 4700.0,
     "opened": "2026-11-19",
     "side": "LONG",
@@ -378,15 +369,6 @@
     "target": 13983.45
   },
   {
-    "entry": 4718.0,
-    "opened": "2026-12-08",
-    "side": "LONG",
-    "source": "report",
-    "stop": 4416.64,
-    "symbol": "RADICO",
-    "target": 5320.71
-  },
-  {
     "entry": 11833.0,
     "opened": "2026-12-10",
     "side": "LONG",
@@ -439,5 +421,14 @@
     "stop": 1565.31,
     "symbol": "PRESTIGE",
     "target": 2254.37
+  },
+  {
+    "entry": 145.15,
+    "opened": "2026-12-15",
+    "side": "LONG",
+    "source": "report",
+    "stop": 131.29,
+    "symbol": "PNB",
+    "target": 172.87
   }
 ]
