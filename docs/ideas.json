@@ -829,46 +829,47 @@
   ]
  },
  "morning": {
-  "day": "2026-12-15",
-  "generated": "2026-12-15T10:00+05:30",
+  "day": "2026-12-16",
+  "generated": "2026-12-16T10:00+05:30",
   "setups": [
    {
-    "symbol": "MUTHOOTFIN",
+    "symbol": "INFY",
     "action": "SELL",
-    "entry": 2452.9,
-    "stop": 2480.7,
-    "target": 2411.2,
-    "score": 70,
+    "entry": 1126.7,
+    "stop": 1146.39,
+    "target": 1097.16,
+    "score": 80,
     "cap": "Large",
     "reasons": [
+     "gap -0.8%",
      "broke below 9:15-10:00 low",
      "below VWAP",
      "daily trend down"
     ]
    },
    {
-    "symbol": "HAVELLS",
+    "symbol": "PIIND",
     "action": "SELL",
-    "entry": 1091.8,
-    "stop": 1102.2,
-    "target": 1076.2,
-    "score": 70,
+    "entry": 1324.9,
+    "stop": 1354.87,
+    "target": 1279.95,
+    "score": 80,
     "cap": "Mid",
     "reasons": [
-     "gap -0.6%",
+     "gap -0.9%",
      "broke below 9:15-10:00 low",
      "below VWAP",
      "daily trend down"
     ]
    },
    {
-    "symbol": "MAZDOCK",
+    "symbol": "INDUSTOWER",
     "action": "SELL",
-    "entry": 1874.2,
-    "stop": 1901.39,
-    "target": 1833.42,
-    "score": 60,
-    "cap": "Large",
+    "entry": 378.0,
+    "stop": 381.77,
+    "target": 372.34,
+    "score": 70,
+    "cap": "Mid",
     "reasons": [
      "gap +0.6%",
      "broke below 9:15-10:00 low",
@@ -877,49 +878,20 @@
     ]
    },
    {
-    "symbol": "ATGL",
+    "symbol": "PATANJALI",
     "action": "SELL",
-    "entry": 529.45,
-    "stop": 534.69,
-    "target": 521.59,
-    "score": 60,
+    "entry": 327.65,
+    "stop": 339.61,
+    "target": 309.71,
+    "score": 70,
     "cap": "Mid",
     "reasons": [
-     "broke below 9:15-10:00 low",
-     "below VWAP",
-     "daily trend down"
-    ]
-   },
-   {
-    "symbol": "IRCTC",
-    "action": "SELL",
-    "entry": 436.5,
-    "stop": 439.51,
-    "target": 431.99,
-    "score": 60,
-    "cap": "Mid",
-    "reasons": [
-     "broke below 9:15-10:00 low",
-     "below VWAP",
-     "daily trend down"
-    ]
-   },
-   {
-    "symbol": "PAGEIND",
-    "action": "SELL",
-    "entry": 31520.0,
-    "stop": 31857.84,
-    "target": 31013.24,
-    "score": 60,
-    "cap": "Mid",
-    "reasons": [
-     "gap +1.2%",
      "broke below 9:15-10:00 low",
      "below VWAP",
      "daily trend down"
     ]
    }
   ],
-  "mood": "Mixed"
+  "mood": "Bearish"
  }
 }
