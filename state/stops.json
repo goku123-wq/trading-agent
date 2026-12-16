@@ -430,5 +430,23 @@
     "stop": 131.29,
     "symbol": "PNB",
     "target": 172.87
+  },
+  {
+    "entry": 517.0,
+    "opened": "2026-12-16",
+    "side": "LONG",
+    "source": "report",
+    "stop": 472.59,
+    "symbol": "KOTAKBANK",
+    "target": 605.83
+  },
+  {
+    "entry": 1249.0,
+    "opened": "2026-12-16",
+    "side": "LONG",
+    "source": "report",
+    "stop": 1121.65,
+    "symbol": "LODHA",
+    "target": 1503.69
   }
 ]
