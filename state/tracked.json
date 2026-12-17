@@ -9,15 +9,6 @@
     "target": 2007.26
   },
   {
-    "entry": 1160.4,
-    "opened": "2026-10-26",
-    "side": "LONG",
-    "source": "report",
-    "stop": 1094.72,
-    "symbol": "ZYDUSLIFE",
-    "target": 1291.76
-  },
-  {
     "entry": 1260.0,
     "opened": "2026-10-26",
     "side": "LONG",
@@ -70,24 +61,6 @@
     "stop": 327.23,
     "symbol": "TATACAP",
     "target": 389.1
-  },
-  {
-    "entry": 3560.0,
-    "opened": "2026-11-06",
-    "side": "LONG",
-    "source": "report",
-    "stop": 3315.73,
-    "symbol": "SIEMENS",
-    "target": 4048.54
-  },
-  {
-    "entry": 6774.0,
-    "opened": "2026-11-06",
-    "side": "LONG",
-    "source": "report",
-    "stop": 6312.58,
-    "symbol": "ABB",
-    "target": 7696.84
   },
   {
     "entry": 418.8,
@@ -448,5 +421,50 @@
     "stop": 1121.65,
     "symbol": "LODHA",
     "target": 1503.69
+  },
+  {
+    "entry": 3221.0,
+    "opened": "2026-12-17",
+    "side": "LONG",
+    "source": "report",
+    "stop": 3046.66,
+    "symbol": "TRENT",
+    "target": 3569.69
+  },
+  {
+    "entry": 291.15,
+    "opened": "2026-12-17",
+    "side": "LONG",
+    "source": "report",
+    "stop": 257.72,
+    "symbol": "BANKBARODA",
+    "target": 358.01
+  },
+  {
+    "entry": 3492.4,
+    "opened": "2026-12-17",
+    "side": "LONG",
+    "source": "report",
+    "stop": 3141.97,
+    "symbol": "M&M",
+    "target": 4193.25
+  },
+  {
+    "entry": 1286.7,
+    "opened": "2026-12-17",
+    "side": "LONG",
+    "source": "report",
+    "stop": 1111.22,
+    "symbol": "MOTILALOFS",
+    "target": 1637.65
+  },
+  {
+    "entry": 4053.0,
+    "opened": "2026-12-17",
+    "side": "LONG",
+    "source": "report",
+    "stop": 3518.82,
+    "symbol": "MCX",
+    "target": 5121.35
   }
 ]
