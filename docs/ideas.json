@@ -634,32 +634,17 @@
   ]
  },
  "morning": {
-  "day": "2026-12-16",
-  "generated": "2026-12-16T10:00+05:30",
+  "day": "2026-12-17",
+  "generated": "2026-12-17T10:00+05:30",
   "setups": [
    {
-    "symbol": "INFY",
+    "symbol": "ADANIENSOL",
     "action": "SELL",
-    "entry": 1126.7,
-    "stop": 1146.39,
-    "target": 1097.16,
+    "entry": 1306.9,
+    "stop": 1327.8,
+    "target": 1275.55,
     "score": 80,
     "cap": "Large",
-    "reasons": [
-     "gap -0.8%",
-     "broke below 9:15-10:00 low",
-     "below VWAP",
-     "daily trend down"
-    ]
-   },
-   {
-    "symbol": "PIIND",
-    "action": "SELL",
-    "entry": 1324.9,
-    "stop": 1354.87,
-    "target": 1279.95,
-    "score": 80,
-    "cap": "Mid",
     "reasons": [
      "gap -0.9%",
      "broke below 9:15-10:00 low",
@@ -668,26 +653,156 @@
     ]
    },
    {
-    "symbol": "INDUSTOWER",
+    "symbol": "ADANIPORTS",
     "action": "SELL",
-    "entry": 378.0,
-    "stop": 381.77,
-    "target": 372.34,
-    "score": 70,
-    "cap": "Mid",
+    "entry": 1815.4,
+    "stop": 1834.24,
+    "target": 1787.14,
+    "score": 80,
+    "cap": "Large",
     "reasons": [
-     "gap +0.6%",
      "broke below 9:15-10:00 low",
      "below VWAP",
      "daily trend down"
     ]
    },
    {
-    "symbol": "PATANJALI",
+    "symbol": "ADANIPOWER",
     "action": "SELL",
-    "entry": 327.65,
-    "stop": 339.61,
-    "target": 309.71,
+    "entry": 189.3,
+    "stop": 192.29,
+    "target": 184.82,
+    "score": 80,
+    "cap": "Large",
+    "reasons": [
+     "broke below 9:15-10:00 low",
+     "below VWAP",
+     "daily trend down"
+    ]
+   },
+   {
+    "symbol": "BERGEPAINT",
+    "action": "SELL",
+    "entry": 444.5,
+    "stop": 451.1,
+    "target": 434.6,
+    "score": 80,
+    "cap": "Mid",
+    "reasons": [
+     "gap -0.8%",
+     "broke below 9:15-10:00 low",
+     "below VWAP",
+     "daily trend down"
+    ]
+   },
+   {
+    "symbol": "DIXON",
+    "action": "SELL",
+    "entry": 12359.0,
+    "stop": 12605.15,
+    "target": 11989.78,
+    "score": 80,
+    "cap": "Mid",
+    "reasons": [
+     "broke below 9:15-10:00 low",
+     "below VWAP",
+     "daily trend down"
+    ]
+   },
+   {
+    "symbol": "HAVELLS",
+    "action": "SELL",
+    "entry": 1074.0,
+    "stop": 1085.2,
+    "target": 1057.2,
+    "score": 80,
+    "cap": "Mid",
+    "reasons": [
+     "gap -1.1%",
+     "broke below 9:15-10:00 low",
+     "below VWAP",
+     "daily trend down"
+    ]
+   },
+   {
+    "symbol": "PRESTIGE",
+    "action": "SELL",
+    "entry": 1695.0,
+    "stop": 1721.6,
+    "target": 1655.1,
+    "score": 80,
+    "cap": "Mid",
+    "reasons": [
+     "gap -1.1%",
+     "broke below 9:15-10:00 low",
+     "below VWAP",
+     "daily trend down"
+    ]
+   },
+   {
+    "symbol": "RVNL",
+    "action": "SELL",
+    "entry": 179.1,
+    "stop": 181.07,
+    "target": 176.15,
+    "score": 80,
+    "cap": "Mid",
+    "reasons": [
+     "gap -1.5%",
+     "broke below 9:15-10:00 low",
+     "below VWAP",
+     "daily trend down"
+    ]
+   },
+   {
+    "symbol": "VMM",
+    "action": "SELL",
+    "entry": 76.12,
+    "stop": 77.65,
+    "target": 73.83,
+    "score": 80,
+    "cap": "Mid",
+    "reasons": [
+     "broke below 9:15-10:00 low",
+     "below VWAP",
+     "daily trend down"
+    ]
+   },
+   {
+    "symbol": "TMPV",
+    "action": "SELL",
+    "entry": 253.0,
+    "stop": 257.24,
+    "target": 246.64,
+    "score": 70,
+    "cap": "Large",
+    "reasons": [
+     "gap +0.8%",
+     "broke below 9:15-10:00 low",
+     "below VWAP",
+     "daily trend down"
+    ]
+   },
+   {
+    "symbol": "COCHINSHIP",
+    "action": "SELL",
+    "entry": 1083.7,
+    "stop": 1100.08,
+    "target": 1059.13,
+    "score": 70,
+    "cap": "Mid",
+    "reasons": [
+     "broke below 9:15-10:00 low",
+     "below VWAP",
+     "daily trend down"
+    ]
+   },
+   {
+    "symbol": "JSWENERGY",
+    "action": "SELL",
+    "entry": 489.0,
+    "stop": 493.7,
+    "target": 481.95,
     "score": 70,
     "cap": "Mid",
     "reasons": [
