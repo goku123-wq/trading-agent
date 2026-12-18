@@ -466,5 +466,32 @@
     "stop": 3518.82,
     "symbol": "MCX",
     "target": 5121.35
+  },
+  {
+    "entry": 1112.0,
+    "opened": "2026-12-18",
+    "side": "LONG",
+    "source": "report",
+    "stop": 1038.47,
+    "symbol": "SBIN",
+    "target": 1259.06
+  },
+  {
+    "entry": 171.99,
+    "opened": "2026-12-18",
+    "side": "LONG",
+    "source": "report",
+    "stop": 147.89,
+    "symbol": "BANKINDIA",
+    "target": 220.18
+  },
+  {
+    "entry": 904.7,
+    "opened": "2026-12-18",
+    "side": "LONG",
+    "source": "report",
+    "stop": 837.39,
+    "symbol": "INDHOTEL",
+    "target": 1039.31
   }
 ]
