@@ -848,161 +848,45 @@
   ]
  },
  "morning": {
-  "day": "2026-12-17",
-  "generated": "2026-12-17T10:00+05:30",
+  "day": "2026-12-18",
+  "generated": "2026-12-18T10:01+05:30",
   "setups": [
    {
-    "symbol": "ADANIENSOL",
-    "action": "SELL",
-    "entry": 1306.9,
-    "stop": 1327.8,
-    "target": 1275.55,
-    "score": 80,
-    "cap": "Large",
-    "reasons": [
-     "gap -0.9%",
-     "broke below 9:15-10:00 low",
-     "below VWAP",
-     "daily trend down"
-    ]
-   },
-   {
-    "symbol": "ADANIPORTS",
-    "action": "SELL",
-    "entry": 1815.4,
-    "stop": 1834.24,
-    "target": 1787.14,
-    "score": 80,
-    "cap": "Large",
-    "reasons": [
-     "broke below 9:15-10:00 low",
-     "below VWAP",
-     "daily trend down"
-    ]
-   },
-   {
-    "symbol": "ADANIPOWER",
-    "action": "SELL",
-    "entry": 189.3,
-    "stop": 192.29,
-    "target": 184.82,
-    "score": 80,
-    "cap": "Large",
-    "reasons": [
-     "broke below 9:15-10:00 low",
-     "below VWAP",
-     "daily trend down"
-    ]
-   },
-   {
-    "symbol": "BERGEPAINT",
-    "action": "SELL",
-    "entry": 444.5,
-    "stop": 451.1,
-    "target": 434.6,
-    "score": 80,
-    "cap": "Mid",
-    "reasons": [
-     "gap -0.8%",
-     "broke below 9:15-10:00 low",
-     "below VWAP",
-     "daily trend down"
-    ]
-   },
-   {
-    "symbol": "DIXON",
-    "action": "SELL",
-    "entry": 12359.0,
-    "stop": 12605.15,
-    "target": 11989.78,
-    "score": 80,
-    "cap": "Mid",
-    "reasons": [
-     "broke below 9:15-10:00 low",
-     "below VWAP",
-     "daily trend down"
-    ]
-   },
-   {
-    "symbol": "HAVELLS",
-    "action": "SELL",
-    "entry": 1074.0,
-    "stop": 1085.2,
-    "target": 1057.2,
-    "score": 80,
-    "cap": "Mid",
-    "reasons": [
-     "gap -1.1%",
-     "broke below 9:15-10:00 low",
-     "below VWAP",
-     "daily trend down"
-    ]
-   },
-   {
-    "symbol": "PRESTIGE",
-    "action": "SELL",
-    "entry": 1695.0,
-    "stop": 1721.6,
-    "target": 1655.1,
-    "score": 80,
-    "cap": "Mid",
-    "reasons": [
-     "gap -1.1%",
-     "broke below 9:15-10:00 low",
-     "below VWAP",
-     "daily trend down"
-    ]
-   },
-   {
-    "symbol": "RVNL",
-    "action": "SELL",
-    "entry": 179.1,
-    "stop": 181.07,
-    "target": 176.15,
-    "score": 80,
-    "cap": "Mid",
-    "reasons": [
-     "gap -1.5%",
-     "broke below 9:15-10:00 low",
-     "below VWAP",
-     "daily trend down"
-    ]
-   },
-   {
-    "symbol": "VMM",
-    "action": "SELL",
-    "entry": 76.12,
-    "stop": 77.65,
-    "target": 73.83,
-    "score": 80,
-    "cap": "Mid",
-    "reasons": [
-     "broke below 9:15-10:00 low",
-     "below VWAP",
-     "daily trend down"
-    ]
-   },
-   {
-    "symbol": "TMPV",
-    "action": "SELL",
-    "entry": 253.0,
-    "stop": 257.24,
-    "target": 246.64,
+    "symbol": "KOTAKBANK",
+    "action": "BUY",
+    "entry": 520.1,
+    "stop": 517.25,
+    "target": 524.37,
     "score": 70,
     "cap": "Large",
     "reasons": [
-     "gap +0.8%",
+     "gap +0.6%",
+     "broke above 9:15-10:00 high",
+     "above VWAP",
+     "daily trend up"
+    ]
+   },
+   {
+    "symbol": "APLAPOLLO",
+    "action": "SELL",
+    "entry": 1645.4,
+    "stop": 1670.0,
+    "target": 1608.5,
+    "score": 70,
+    "cap": "Mid",
+    "reasons": [
+     "gap -0.6%",
      "broke below 9:15-10:00 low",
      "below VWAP",
      "daily trend down"
     ]
    },
    {
-    "symbol": "COCHINSHIP",
+    "symbol": "NTPCGREEN",
     "action": "SELL",
-    "entry": 1083.7,
-    "stop": 1100.08,
-    "target": 1059.13,
+    "entry": 79.8,
+    "stop": 80.33,
+    "target": 79.0,
     "score": 70,
     "cap": "Mid",
     "reasons": [
@@ -1012,12 +896,69 @@
     ]
    },
    {
-    "symbol": "JSWENERGY",
+    "symbol": "PREMIERENE",
     "action": "SELL",
-    "entry": 489.0,
-    "stop": 493.7,
-    "target": 481.95,
+    "entry": 750.55,
+    "stop": 762.71,
+    "target": 732.32,
     "score": 70,
+    "cap": "Mid",
+    "reasons": [
+     "broke below 9:15-10:00 low",
+     "below VWAP",
+     "daily trend down"
+    ]
+   },
+   {
+    "symbol": "WAAREEENER",
+    "action": "SELL",
+    "entry": 2176.6,
+    "stop": 2229.64,
+    "target": 2097.04,
+    "score": 70,
+    "cap": "Mid",
+    "reasons": [
+     "broke below 9:15-10:00 low",
+     "below VWAP",
+     "daily trend down"
+    ]
+   },
+   {
+    "symbol": "HAL",
+    "action": "BUY",
+    "entry": 5454.0,
+    "stop": 5378.54,
+    "target": 5567.19,
+    "score": 60,
+    "cap": "Large",
+    "reasons": [
+     "broke above 9:15-10:00 high",
+     "above VWAP",
+     "daily trend up"
+    ]
+   },
+   {
+    "symbol": "HINDCOPPER",
+    "action": "SELL",
+    "entry": 383.75,
+    "stop": 388.5,
+    "target": 376.62,
+    "score": 60,
+    "cap": "Mid",
+    "reasons": [
+     "gap +1.3%",
+     "broke below 9:15-10:00 low",
+     "below VWAP",
+     "daily trend down"
+    ]
+   },
+   {
+    "symbol": "PAGEIND",
+    "action": "SELL",
+    "entry": 30390.0,
+    "stop": 30650.0,
+    "target": 30000.0,
+    "score": 60,
     "cap": "Mid",
     "reasons": [
      "broke below 9:15-10:00 low",
@@ -1026,6 +967,6 @@
     ]
    }
   ],
-  "mood": "Bearish"
+  "mood": "Mixed"
  }
 }
