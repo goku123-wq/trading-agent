@@ -36,15 +36,6 @@
     "target": 1668.37
   },
   {
-    "entry": 429.05,
-    "opened": "2026-11-05",
-    "side": "LONG",
-    "source": "report",
-    "stop": 398.17,
-    "symbol": "TMCV",
-    "target": 490.82
-  },
-  {
     "entry": 347.85,
     "opened": "2026-11-05",
     "side": "LONG",
@@ -270,24 +261,6 @@
     "target": 1066.65
   },
   {
-    "entry": 604.0,
-    "opened": "2026-12-04",
-    "side": "LONG",
-    "source": "report",
-    "stop": 542.43,
-    "symbol": "LICHSGFIN",
-    "target": 727.13
-  },
-  {
-    "entry": 355.9,
-    "opened": "2026-12-04",
-    "side": "LONG",
-    "source": "report",
-    "stop": 334.3,
-    "symbol": "FEDERALBNK",
-    "target": 399.1
-  },
-  {
     "entry": 5580.0,
     "opened": "2026-12-07",
     "side": "LONG",
@@ -484,5 +457,23 @@
     "stop": 1129.98,
     "symbol": "360ONE",
     "target": 1543.73
+  },
+  {
+    "entry": 1698.0,
+    "opened": "2026-12-22",
+    "side": "LONG",
+    "source": "report",
+    "stop": 1586.6,
+    "symbol": "BLUESTARCO",
+    "target": 1920.8
+  },
+  {
+    "entry": 701.0,
+    "opened": "2026-12-22",
+    "side": "LONG",
+    "source": "report",
+    "stop": 610.31,
+    "symbol": "KALYANKJIL",
+    "target": 882.39
   }
 ]
