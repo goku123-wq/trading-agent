@@ -464,17 +464,32 @@
   ]
  },
  "morning": {
-  "day": "2026-12-22",
-  "generated": "2026-12-22T10:01+05:30",
+  "day": "2026-12-23",
+  "generated": "2026-12-23T10:01+05:30",
   "setups": [
    {
-    "symbol": "ASTRAL",
+    "symbol": "AUBANK",
     "action": "SELL",
-    "entry": 1185.0,
-    "stop": 1196.92,
-    "target": 1167.12,
-    "score": 80,
+    "entry": 936.3,
+    "stop": 943.6,
+    "target": 925.35,
+    "score": 70,
     "cap": "Mid",
+    "reasons": [
+     "gap -1.2%",
+     "broke below 9:15-10:00 low",
+     "below VWAP",
+     "daily trend down"
+    ]
+   },
+   {
+    "symbol": "LTM",
+    "action": "SELL",
+    "entry": 4158.1,
+    "stop": 4213.91,
+    "target": 4074.38,
+    "score": 60,
+    "cap": "Large",
     "reasons": [
      "broke below 9:15-10:00 low",
      "below VWAP",
@@ -482,64 +497,35 @@
     ]
    },
    {
-    "symbol": "MAHABANK",
-    "action": "SELL",
-    "entry": 85.5,
-    "stop": 87.75,
-    "target": 82.12,
-    "score": 80,
-    "cap": "Mid",
+    "symbol": "POWERGRID",
+    "action": "BUY",
+    "entry": 270.7,
+    "stop": 268.02,
+    "target": 274.72,
+    "score": 60,
+    "cap": "Large",
     "reasons": [
-     "broke below 9:15-10:00 low",
-     "below VWAP",
-     "daily trend down"
+     "broke above 9:15-10:00 high",
+     "above VWAP",
+     "daily trend up"
     ]
    },
    {
-    "symbol": "DABUR",
+    "symbol": "ICICIGI",
     "action": "SELL",
-    "entry": 383.0,
-    "stop": 386.96,
-    "target": 377.06,
-    "score": 80,
+    "entry": 1646.9,
+    "stop": 1665.18,
+    "target": 1619.48,
+    "score": 60,
     "cap": "Mid",
     "reasons": [
-     "broke below 9:15-10:00 low",
-     "below VWAP",
-     "daily trend down"
-    ]
-   },
-   {
-    "symbol": "GMRAIRPORT",
-    "action": "SELL",
-    "entry": 90.28,
-    "stop": 91.5,
-    "target": 88.45,
-    "score": 80,
-    "cap": "Mid",
-    "reasons": [
-     "gap -0.5%",
-     "broke below 9:15-10:00 low",
-     "below VWAP",
-     "daily trend down"
-    ]
-   },
-   {
-    "symbol": "PIIND",
-    "action": "SELL",
-    "entry": 1287.8,
-    "stop": 1318.53,
-    "target": 1241.7,
-    "score": 80,
-    "cap": "Mid",
-    "reasons": [
-     "gap -0.5%",
+     "gap +1.1%",
      "broke below 9:15-10:00 low",
      "below VWAP",
      "daily trend down"
     ]
    }
   ],
-  "mood": "Bearish"
+  "mood": "Mixed"
  }
 }
