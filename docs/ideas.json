@@ -1243,68 +1243,309 @@
   ]
  },
  "morning": {
-  "day": "2026-12-23",
-  "generated": "2026-12-23T10:01+05:30",
+  "day": "2026-12-24",
+  "generated": "2026-12-24T10:01+05:30",
   "setups": [
    {
-    "symbol": "AUBANK",
+    "symbol": "BHARTIARTL",
     "action": "SELL",
-    "entry": 936.3,
-    "stop": 943.6,
-    "target": 925.35,
+    "entry": 1947.0,
+    "stop": 1968.95,
+    "target": 1914.07,
+    "score": 80,
+    "cap": "Large",
+    "reasons": [
+     "broke below 9:15-10:00 low",
+     "below VWAP",
+     "daily trend down"
+    ]
+   },
+   {
+    "symbol": "GODREJCP",
+    "action": "SELL",
+    "entry": 852.5,
+    "stop": 868.2,
+    "target": 828.95,
+    "score": 80,
+    "cap": "Large",
+    "reasons": [
+     "gap -0.5%",
+     "broke below 9:15-10:00 low",
+     "below VWAP",
+     "daily trend down"
+    ]
+   },
+   {
+    "symbol": "INFY",
+    "action": "SELL",
+    "entry": 1097.5,
+    "stop": 1109.2,
+    "target": 1079.95,
+    "score": 80,
+    "cap": "Large",
+    "reasons": [
+     "broke below 9:15-10:00 low",
+     "below VWAP",
+     "daily trend down"
+    ]
+   },
+   {
+    "symbol": "MAZDOCK",
+    "action": "SELL",
+    "entry": 1887.1,
+    "stop": 1912.81,
+    "target": 1848.54,
+    "score": 80,
+    "cap": "Large",
+    "reasons": [
+     "broke below 9:15-10:00 low",
+     "below VWAP",
+     "daily trend down"
+    ]
+   },
+   {
+    "symbol": "TMPV",
+    "action": "SELL",
+    "entry": 251.55,
+    "stop": 253.15,
+    "target": 249.15,
+    "score": 80,
+    "cap": "Large",
+    "reasons": [
+     "broke below 9:15-10:00 low",
+     "below VWAP",
+     "daily trend down"
+    ]
+   },
+   {
+    "symbol": "ULTRACEMCO",
+    "action": "SELL",
+    "entry": 11786.0,
+    "stop": 11882.22,
+    "target": 11641.68,
+    "score": 80,
+    "cap": "Large",
+    "reasons": [
+     "gap -0.7%",
+     "broke below 9:15-10:00 low",
+     "below VWAP",
+     "daily trend down"
+    ]
+   },
+   {
+    "symbol": "WIPRO",
+    "action": "SELL",
+    "entry": 184.39,
+    "stop": 186.82,
+    "target": 180.74,
+    "score": 80,
+    "cap": "Large",
+    "reasons": [
+     "broke below 9:15-10:00 low",
+     "below VWAP",
+     "daily trend down"
+    ]
+   },
+   {
+    "symbol": "APLAPOLLO",
+    "action": "SELL",
+    "entry": 1606.2,
+    "stop": 1615.8,
+    "target": 1591.8,
+    "score": 80,
+    "cap": "Mid",
+    "reasons": [
+     "broke below 9:15-10:00 low",
+     "below VWAP",
+     "daily trend down"
+    ]
+   },
+   {
+    "symbol": "GMRAIRPORT",
+    "action": "SELL",
+    "entry": 91.47,
+    "stop": 92.46,
+    "target": 89.99,
+    "score": 80,
+    "cap": "Mid",
+    "reasons": [
+     "gap -0.5%",
+     "broke below 9:15-10:00 low",
+     "below VWAP",
+     "daily trend down"
+    ]
+   },
+   {
+    "symbol": "INDUSTOWER",
+    "action": "SELL",
+    "entry": 365.6,
+    "stop": 368.3,
+    "target": 361.55,
+    "score": 80,
+    "cap": "Mid",
+    "reasons": [
+     "gap -0.8%",
+     "broke below 9:15-10:00 low",
+     "below VWAP",
+     "daily trend down"
+    ]
+   },
+   {
+    "symbol": "JSWENERGY",
+    "action": "SELL",
+    "entry": 480.55,
+    "stop": 489.4,
+    "target": 467.27,
+    "score": 80,
+    "cap": "Mid",
+    "reasons": [
+     "broke below 9:15-10:00 low",
+     "below VWAP",
+     "daily trend down"
+    ]
+   },
+   {
+    "symbol": "PERSISTENT",
+    "action": "SELL",
+    "entry": 6125.0,
+    "stop": 6217.49,
+    "target": 5986.27,
+    "score": 80,
+    "cap": "Mid",
+    "reasons": [
+     "broke below 9:15-10:00 low",
+     "below VWAP",
+     "daily trend down"
+    ]
+   },
+   {
+    "symbol": "UPL",
+    "action": "SELL",
+    "entry": 482.05,
+    "stop": 486.6,
+    "target": 475.22,
+    "score": 80,
+    "cap": "Mid",
+    "reasons": [
+     "broke below 9:15-10:00 low",
+     "below VWAP",
+     "daily trend down"
+    ]
+   },
+   {
+    "symbol": "AMBUJACEM",
+    "action": "SELL",
+    "entry": 329.7,
+    "stop": 333.6,
+    "target": 323.85,
+    "score": 70,
+    "cap": "Large",
+    "reasons": [
+     "broke below 9:15-10:00 low",
+     "below VWAP",
+     "daily trend down"
+    ]
+   },
+   {
+    "symbol": "BAJAJFINSV",
+    "action": "SELL",
+    "entry": 1816.2,
+    "stop": 1829.6,
+    "target": 1796.1,
+    "score": 70,
+    "cap": "Large",
+    "reasons": [
+     "broke below 9:15-10:00 low",
+     "below VWAP",
+     "daily trend down"
+    ]
+   },
+   {
+    "symbol": "BAJAJHLDNG",
+    "action": "SELL",
+    "entry": 11408.0,
+    "stop": 11573.6,
+    "target": 11159.6,
+    "score": 70,
+    "cap": "Large",
+    "reasons": [
+     "broke below 9:15-10:00 low",
+     "below VWAP",
+     "daily trend down"
+    ]
+   },
+   {
+    "symbol": "MAHABANK",
+    "action": "SELL",
+    "entry": 87.56,
+    "stop": 89.89,
+    "target": 84.06,
     "score": 70,
     "cap": "Mid",
     "reasons": [
-     "gap -1.2%",
      "broke below 9:15-10:00 low",
      "below VWAP",
      "daily trend down"
     ]
    },
    {
-    "symbol": "LTM",
+    "symbol": "COCHINSHIP",
     "action": "SELL",
-    "entry": 4158.1,
-    "stop": 4213.91,
-    "target": 4074.38,
-    "score": 60,
-    "cap": "Large",
-    "reasons": [
-     "broke below 9:15-10:00 low",
-     "below VWAP",
-     "daily trend down"
-    ]
-   },
-   {
-    "symbol": "POWERGRID",
-    "action": "BUY",
-    "entry": 270.7,
-    "stop": 268.02,
-    "target": 274.72,
-    "score": 60,
-    "cap": "Large",
-    "reasons": [
-     "broke above 9:15-10:00 high",
-     "above VWAP",
-     "daily trend up"
-    ]
-   },
-   {
-    "symbol": "ICICIGI",
-    "action": "SELL",
-    "entry": 1646.9,
-    "stop": 1665.18,
-    "target": 1619.48,
-    "score": 60,
+    "entry": 1074.8,
+    "stop": 1087.32,
+    "target": 1056.03,
+    "score": 70,
     "cap": "Mid",
     "reasons": [
-     "gap +1.1%",
+     "broke below 9:15-10:00 low",
+     "below VWAP",
+     "daily trend down"
+    ]
+   },
+   {
+    "symbol": "CONCOR",
+    "action": "SELL",
+    "entry": 401.1,
+    "stop": 404.0,
+    "target": 396.75,
+    "score": 70,
+    "cap": "Mid",
+    "reasons": [
+     "gap +0.7%",
+     "broke below 9:15-10:00 low",
+     "below VWAP",
+     "daily trend down"
+    ]
+   },
+   {
+    "symbol": "INDHOTEL",
+    "action": "SELL",
+    "entry": 881.55,
+    "stop": 888.7,
+    "target": 870.82,
+    "score": 70,
+    "cap": "Mid",
+    "reasons": [
+     "broke below 9:15-10:00 low",
+     "below VWAP",
+     "daily trend down"
+    ]
+   },
+   {
+    "symbol": "TATAINVEST",
+    "action": "SELL",
+    "entry": 575.55,
+    "stop": 581.05,
+    "target": 567.3,
+    "score": 70,
+    "cap": "Mid",
+    "reasons": [
      "broke below 9:15-10:00 low",
      "below VWAP",
      "daily trend down"
     ]
    }
   ],
-  "mood": "Mixed"
+  "mood": "Bearish"
  }
 }
