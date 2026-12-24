@@ -108,15 +108,6 @@
     "target": 3799.84
   },
   {
-    "entry": 2338.0,
-    "opened": "2026-11-17",
-    "side": "LONG",
-    "source": "report",
-    "stop": 2046.08,
-    "symbol": "LAURUSLABS",
-    "target": 2921.84
-  },
-  {
     "entry": 4700.0,
     "opened": "2026-11-19",
     "side": "LONG",
@@ -142,15 +133,6 @@
     "stop": 1881.94,
     "symbol": "COFORGE",
     "target": 2496.23
-  },
-  {
-    "entry": 2468.4,
-    "opened": "2026-11-23",
-    "side": "LONG",
-    "source": "report",
-    "stop": 2295.81,
-    "symbol": "MPHASIS",
-    "target": 2813.58
   },
   {
     "entry": 187.5,
@@ -441,15 +423,6 @@
     "target": 220.18
   },
   {
-    "entry": 904.7,
-    "opened": "2026-12-18",
-    "side": "LONG",
-    "source": "report",
-    "stop": 837.39,
-    "symbol": "INDHOTEL",
-    "target": 1039.31
-  },
-  {
     "entry": 1267.9,
     "opened": "2026-12-21",
     "side": "LONG",
@@ -475,5 +448,23 @@
     "stop": 610.31,
     "symbol": "KALYANKJIL",
     "target": 882.39
+  },
+  {
+    "entry": 146.69,
+    "opened": "2026-12-24",
+    "side": "LONG",
+    "source": "report",
+    "stop": 139.42,
+    "symbol": "IOC",
+    "target": 161.23
+  },
+  {
+    "entry": 572.0,
+    "opened": "2026-12-24",
+    "side": "LONG",
+    "source": "report",
+    "stop": 534.14,
+    "symbol": "LICHSGFIN",
+    "target": 647.72
   }
 ]
