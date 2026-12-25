@@ -6,7 +6,7 @@
 
 ## Stop-loss / target alerts
 
-- 🔴 INDHOTEL hit stop-loss 837.39 (price 880.0, report idea)
+_None today._
 
 ## Your positions
 
@@ -50,7 +50,6 @@ Uses ₹49.9k of your ₹50.0k | +₹1.4k at targets | -₹961 if all stops hit
 | JSWSTEEL | BUY | 1309.4 | 1257.3 | 1413.6 | 2.0 | 80 | Large | uptrend: price and 50-day above 200-day average; pulled back near 20-day/50-day average; RSI 49 and turning up |
 | SBIN | BUY | 1092.0 | 1044.09 | 1187.83 | 2.0 | 80 | Large | uptrend: price and 50-day above 200-day average; pulled back near 20-day/50-day average; RSI 48 and turning up |
 | TRENT | BUY | 3211.0 | 3035.63 | 3561.75 | 2.0 | 80 | Large | uptrend: price and 50-day above 200-day average; pulled back near 20-day/50-day average; RSI 50 and turning up |
-| EMBASSY | BUY | 427.95 | 416.68 | 450.49 | 2.0 | 80 | Mid | uptrend: price and 50-day above 200-day average; pulled back near 20-day/50-day average; RSI 55 and turning up |
 | GLAXO | BUY | 2749.3 | 2604.81 | 3038.29 | 2.0 | 80 | Mid | uptrend: price and 50-day above 200-day average; pulled back near 20-day/50-day average; RSI 45 and turning up |
 | HINDPETRO | BUY | 393.2 | 369.68 | 440.24 | 2.0 | 80 | Mid | uptrend: price and 50-day above 200-day average; pulled back near 20-day/50-day average; RSI 57 and turning up |
 | KALYANKJIL | BUY | 717.3 | 616.9 | 918.1 | 2.0 | 80 | Mid | uptrend: price and 50-day above 200-day average; pulled back near 20-day/50-day average; RSI 60 and turning up |
@@ -63,6 +62,7 @@ Uses ₹49.9k of your ₹50.0k | +₹1.4k at targets | -₹961 if all stops hit
 | ASIANPAINT | SELL/EXIT | 2470.0 | 2584.48 | 2241.05 | 2.0 | 80 | Large | closed below 200-day average |
 | WIPRO | SELL/EXIT | 182.13 | 192.34 | 161.7 | 2.0 | 80 | Large | closed below 200-day average |
 | DIXON | SELL/EXIT | 12384.0 | 13194.11 | 10763.78 | 2.0 | 80 | Mid | closed below 200-day average |
+| EMBASSY | SELL/EXIT | 426.69 | 438.32 | 403.43 | 2.0 | 80 | Mid | 50-day average crossed below 200-day |
 | GODREJPROP | SELL/EXIT | 1780.0 | 1901.18 | 1537.64 | 2.0 | 80 | Mid | closed below 200-day average |
 | LICI | SELL/EXIT | 401.5 | 416.44 | 371.63 | 2.0 | 80 | Mid | closed below 200-day average |
 | MPHASIS | SELL/EXIT | 2267.0 | 2435.0 | 1931.01 | 2.0 | 80 | Mid | closed below 200-day average |
@@ -124,6 +124,3 @@ Trigger only if price crosses the entry level after 9:30 AM. Square off by 3:15 
 | PETRONET | BUY above | 342.16 | 337.45 | 349.22 | 1.5 | 50 | Mid | narrowest range of last 7 days (NR7); trend up (above 20 and 50-day averages) |
 | PREMIERENE | SELL below | 694.09 | 711.85 | 667.45 | 1.5 | 50 | Mid | narrowest range of last 7 days (NR7); trend down (below 20 and 50-day averages) |
 | TATAINVEST | SELL below | 573.28 | 581.4 | 561.11 | 1.5 | 50 | Mid | narrowest range of last 7 days (NR7); trend down (below 20 and 50-day averages) |
-
-
-_No data for: HDFCBANK_

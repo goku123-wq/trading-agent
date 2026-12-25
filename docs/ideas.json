@@ -1,7 +1,7 @@
 {
  "daily": {
   "day": "2026-12-24",
-  "generated": "2026-12-24T17:01+05:30",
+  "generated": "2026-12-25T17:00+05:30",
   "long_term": [
    {
     "symbol": "GRASIM",
@@ -101,20 +101,6 @@
      "uptrend: price and 50-day above 200-day average",
      "pulled back near 20-day/50-day average",
      "RSI 50 and turning up"
-    ]
-   },
-   {
-    "symbol": "EMBASSY",
-    "action": "BUY",
-    "entry": 427.95,
-    "stop": 416.68,
-    "target": 450.49,
-    "score": 80,
-    "cap": "Mid",
-    "reasons": [
-     "uptrend: price and 50-day above 200-day average",
-     "pulled back near 20-day/50-day average",
-     "RSI 55 and turning up"
     ]
    },
    {
