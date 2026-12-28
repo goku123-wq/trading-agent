@@ -466,5 +466,23 @@
     "stop": 534.14,
     "symbol": "LICHSGFIN",
     "target": 647.72
+  },
+  {
+    "entry": 297.2,
+    "opened": "2026-12-28",
+    "side": "LONG",
+    "source": "report",
+    "stop": 285.04,
+    "symbol": "ITC",
+    "target": 321.53
+  },
+  {
+    "entry": 1390.0,
+    "opened": "2026-12-28",
+    "side": "LONG",
+    "source": "report",
+    "stop": 1278.4,
+    "symbol": "UNOMINDA",
+    "target": 1613.2
   }
 ]
