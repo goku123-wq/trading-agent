@@ -1426,96 +1426,25 @@
   ]
  },
  "morning": {
-  "day": "2026-12-28",
-  "generated": "2026-12-28T10:01+05:30",
+  "day": "2026-12-29",
+  "generated": "2026-12-29T10:01+05:30",
   "setups": [
    {
-    "symbol": "SHRIRAMFIN",
-    "action": "SELL",
-    "entry": 858.65,
-    "stop": 869.31,
-    "target": 842.66,
-    "score": 80,
-    "cap": "Large",
-    "reasons": [
-     "broke below 9:15-10:00 low",
-     "below VWAP",
-     "daily trend down"
-    ]
-   },
-   {
-    "symbol": "MCX",
-    "action": "SELL",
-    "entry": 3852.1,
-    "stop": 3925.51,
-    "target": 3741.98,
-    "score": 80,
-    "cap": "Mid",
-    "reasons": [
-     "gap -0.6%",
-     "broke below 9:15-10:00 low",
-     "below VWAP",
-     "daily trend down"
-    ]
-   },
-   {
-    "symbol": "SAIL",
-    "action": "SELL",
-    "entry": 149.0,
-    "stop": 151.57,
-    "target": 145.14,
-    "score": 80,
-    "cap": "Mid",
-    "reasons": [
-     "gap -0.8%",
-     "broke below 9:15-10:00 low",
-     "below VWAP",
-     "daily trend down"
-    ]
-   },
-   {
-    "symbol": "UNITDSPR",
-    "action": "SELL",
-    "entry": 1317.3,
-    "stop": 1332.7,
-    "target": 1294.2,
-    "score": 80,
-    "cap": "Mid",
-    "reasons": [
-     "broke below 9:15-10:00 low",
-     "below VWAP",
-     "daily trend down"
-    ]
-   },
-   {
-    "symbol": "NESTLEIND",
-    "action": "SELL",
-    "entry": 1275.8,
-    "stop": 1287.0,
-    "target": 1259.0,
-    "score": 70,
-    "cap": "Large",
-    "reasons": [
-     "broke below 9:15-10:00 low",
-     "below VWAP",
-     "daily trend down"
-    ]
-   },
-   {
-    "symbol": "BALKRISIND",
-    "action": "SELL",
-    "entry": 2246.0,
-    "stop": 2272.6,
-    "target": 2206.1,
+    "symbol": "ASTERDM",
+    "action": "BUY",
+    "entry": 876.6,
+    "stop": 872.35,
+    "target": 882.97,
     "score": 70,
     "cap": "Mid",
     "reasons": [
-     "broke below 9:15-10:00 low",
-     "below VWAP",
-     "daily trend down"
+     "gap +0.8%",
+     "broke above 9:15-10:00 high",
+     "above VWAP",
+     "daily trend up"
     ]
    }
   ],
-  "mood": "Bearish"
+  "mood": "Mixed"
  }
 }
