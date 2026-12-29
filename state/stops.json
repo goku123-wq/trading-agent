@@ -484,5 +484,23 @@
     "stop": 1278.4,
     "symbol": "UNOMINDA",
     "target": 1613.2
+  },
+  {
+    "entry": 2800.0,
+    "opened": "2026-12-29",
+    "side": "LONG",
+    "source": "report",
+    "stop": 2517.94,
+    "symbol": "BOSCHLTD",
+    "target": 3364.11
+  },
+  {
+    "entry": 4232.7,
+    "opened": "2026-12-29",
+    "side": "LONG",
+    "source": "report",
+    "stop": 3786.37,
+    "symbol": "BSE",
+    "target": 5125.37
   }
 ]
