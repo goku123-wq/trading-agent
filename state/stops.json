@@ -63,15 +63,6 @@
     "target": 444.19
   },
   {
-    "entry": 822.6,
-    "opened": "2026-11-11",
-    "side": "LONG",
-    "source": "report",
-    "stop": 757.9,
-    "symbol": "CGPOWER",
-    "target": 952.0
-  },
-  {
     "entry": 80.93,
     "opened": "2026-11-12",
     "side": "LONG",
@@ -187,15 +178,6 @@
     "stop": 13339.9,
     "symbol": "APARINDS",
     "target": 17030.19
-  },
-  {
-    "entry": 1441.5,
-    "opened": "2026-12-01",
-    "side": "LONG",
-    "source": "report",
-    "stop": 1344.97,
-    "symbol": "MEDANTA",
-    "target": 1634.57
   },
   {
     "entry": 4430.8,
@@ -502,5 +484,23 @@
     "stop": 3786.37,
     "symbol": "BSE",
     "target": 5125.37
+  },
+  {
+    "entry": 5187.5,
+    "opened": "2026-12-30",
+    "side": "LONG",
+    "source": "report",
+    "stop": 4807.79,
+    "symbol": "TORNTPHARM",
+    "target": 5946.92
+  },
+  {
+    "entry": 274.35,
+    "opened": "2026-12-30",
+    "side": "LONG",
+    "source": "report",
+    "stop": 245.35,
+    "symbol": "MEESHO",
+    "target": 332.36
   }
 ]
