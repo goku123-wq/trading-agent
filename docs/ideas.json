@@ -1066,25 +1066,9 @@
   ]
  },
  "morning": {
-  "day": "2026-12-29",
-  "generated": "2026-12-29T10:01+05:30",
-  "setups": [
-   {
-    "symbol": "ASTERDM",
-    "action": "BUY",
-    "entry": 876.6,
-    "stop": 872.35,
-    "target": 882.97,
-    "score": 70,
-    "cap": "Mid",
-    "reasons": [
-     "gap +0.8%",
-     "broke above 9:15-10:00 high",
-     "above VWAP",
-     "daily trend up"
-    ]
-   }
-  ],
-  "mood": "Mixed"
+  "day": "2026-12-30",
+  "generated": "2026-12-30T10:01+05:30",
+  "setups": [],
+  "mood": "Bullish"
  }
 }
