@@ -252,15 +252,6 @@
     "target": 1960.45
   },
   {
-    "entry": 12307.0,
-    "opened": "2026-12-08",
-    "side": "LONG",
-    "source": "report",
-    "stop": 11468.77,
-    "symbol": "ULTRACEMCO",
-    "target": 13983.45
-  },
-  {
     "entry": 11833.0,
     "opened": "2026-12-10",
     "side": "LONG",
@@ -414,15 +405,6 @@
     "target": 1543.73
   },
   {
-    "entry": 1698.0,
-    "opened": "2026-12-22",
-    "side": "LONG",
-    "source": "report",
-    "stop": 1586.6,
-    "symbol": "BLUESTARCO",
-    "target": 1920.8
-  },
-  {
     "entry": 701.0,
     "opened": "2026-12-22",
     "side": "LONG",
@@ -502,5 +484,23 @@
     "stop": 245.35,
     "symbol": "MEESHO",
     "target": 332.36
+  },
+  {
+    "entry": 5433.0,
+    "opened": "2026-12-31",
+    "side": "LONG",
+    "source": "report",
+    "stop": 5083.96,
+    "symbol": "HAL",
+    "target": 6131.07
+  },
+  {
+    "entry": 336.95,
+    "opened": "2026-12-31",
+    "side": "LONG",
+    "source": "report",
+    "stop": 318.14,
+    "symbol": "PETRONET",
+    "target": 374.57
   }
 ]
