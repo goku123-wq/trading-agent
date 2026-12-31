@@ -646,9 +646,68 @@
   ]
  },
  "morning": {
-  "day": "2026-12-30",
-  "generated": "2026-12-30T10:01+05:30",
-  "setups": [],
-  "mood": "Bullish"
+  "day": "2026-12-31",
+  "generated": "2026-12-31T10:00+05:30",
+  "setups": [
+   {
+    "symbol": "SHREECEM",
+    "action": "SELL",
+    "entry": 21885.0,
+    "stop": 22095.0,
+    "target": 21570.0,
+    "score": 70,
+    "cap": "Mid",
+    "reasons": [
+     "gap -1.4%",
+     "broke below 9:15-10:00 low",
+     "below VWAP",
+     "daily trend down"
+    ]
+   },
+   {
+    "symbol": "EICHERMOT",
+    "action": "BUY",
+    "entry": 8432.5,
+    "stop": 8339.7,
+    "target": 8571.7,
+    "score": 60,
+    "cap": "Large",
+    "reasons": [
+     "gap -0.6%",
+     "broke above 9:15-10:00 high",
+     "above VWAP",
+     "daily trend up"
+    ]
+   },
+   {
+    "symbol": "COROMANDEL",
+    "action": "SELL",
+    "entry": 1950.0,
+    "stop": 1981.98,
+    "target": 1902.02,
+    "score": 60,
+    "cap": "Mid",
+    "reasons": [
+     "broke below 9:15-10:00 low",
+     "below VWAP",
+     "daily trend down"
+    ]
+   },
+   {
+    "symbol": "ITCHOTELS",
+    "action": "BUY",
+    "entry": 201.18,
+    "stop": 198.56,
+    "target": 205.11,
+    "score": 60,
+    "cap": "Mid",
+    "reasons": [
+     "broke above 9:15-10:00 high",
+     "above VWAP",
+     "daily trend up"
+    ]
+   }
+  ],
+  "mood": "Mixed"
  }
 }
