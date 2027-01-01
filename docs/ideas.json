@@ -1,74 +1,14 @@
 {
  "daily": {
-  "day": "2026-12-31",
-  "generated": "2026-12-31T17:01+05:30",
+  "day": "2027-01-01",
+  "generated": "2027-01-01T17:00+05:30",
   "long_term": [
    {
-    "symbol": "HAL",
+    "symbol": "MCX",
     "action": "BUY",
-    "entry": 5433.0,
-    "stop": 5083.96,
-    "target": 6131.07,
-    "score": 90,
-    "cap": "Large",
-    "reasons": [
-     "uptrend: price and 50-day above 200-day average",
-     "pulled back near 20-day/50-day average",
-     "RSI 51 and turning up",
-     "up day on above-average volume"
-    ]
-   },
-   {
-    "symbol": "ICICIBANK",
-    "action": "BUY",
-    "entry": 1623.8,
-    "stop": 1555.11,
-    "target": 1761.19,
-    "score": 90,
-    "cap": "Large",
-    "reasons": [
-     "uptrend: price and 50-day above 200-day average",
-     "pulled back near 20-day/50-day average",
-     "RSI 51 and turning up",
-     "up day on above-average volume"
-    ]
-   },
-   {
-    "symbol": "KOTAKBANK",
-    "action": "BUY",
-    "entry": 521.7,
-    "stop": 488.2,
-    "target": 588.7,
-    "score": 90,
-    "cap": "Large",
-    "reasons": [
-     "uptrend: price and 50-day above 200-day average",
-     "pulled back near 20-day/50-day average",
-     "RSI 58 and turning up",
-     "up day on above-average volume"
-    ]
-   },
-   {
-    "symbol": "M&M",
-    "action": "BUY",
-    "entry": 3480.3,
-    "stop": 3257.82,
-    "target": 3925.25,
-    "score": 90,
-    "cap": "Large",
-    "reasons": [
-     "uptrend: price and 50-day above 200-day average",
-     "pulled back near 20-day/50-day average",
-     "RSI 56 and turning up",
-     "up day on above-average volume"
-    ]
-   },
-   {
-    "symbol": "ABBOTINDIA",
-    "action": "BUY",
-    "entry": 27390.0,
-    "stop": 26216.15,
-    "target": 29737.69,
+    "entry": 4023.0,
+    "stop": 3657.3,
+    "target": 4754.4,
     "score": 90,
     "cap": "Mid",
     "reasons": [
@@ -76,227 +16,56 @@
      "pulled back near 20-day/50-day average",
      "RSI 56 and turning up",
      "up day on above-average volume"
-    ]
-   },
-   {
-    "symbol": "ABCAPITAL",
-    "action": "BUY",
-    "entry": 408.2,
-    "stop": 387.26,
-    "target": 450.08,
-    "score": 90,
-    "cap": "Mid",
-    "reasons": [
-     "uptrend: price and 50-day above 200-day average",
-     "pulled back near 20-day/50-day average",
-     "RSI 52 and turning up",
-     "up day on above-average volume"
-    ]
-   },
-   {
-    "symbol": "BHEL",
-    "action": "BUY",
-    "entry": 443.25,
-    "stop": 415.98,
-    "target": 497.79,
-    "score": 90,
-    "cap": "Mid",
-    "reasons": [
-     "uptrend: price and 50-day above 200-day average",
-     "pulled back near 20-day/50-day average",
-     "RSI 52 and turning up",
-     "up day on above-average volume"
-    ]
-   },
-   {
-    "symbol": "PETRONET",
-    "action": "BUY",
-    "entry": 336.95,
-    "stop": 318.14,
-    "target": 374.57,
-    "score": 90,
-    "cap": "Mid",
-    "reasons": [
-     "uptrend: price and 50-day above 200-day average",
-     "pulled back near 20-day/50-day average",
-     "RSI 53 and turning up",
-     "up day on above-average volume"
-    ]
-   },
-   {
-    "symbol": "ABB",
-    "action": "BUY",
-    "entry": 7599.0,
-    "stop": 6988.77,
-    "target": 8819.47,
-    "score": 80,
-    "cap": "Large",
-    "reasons": [
-     "uptrend: price and 50-day above 200-day average",
-     "pulled back near 20-day/50-day average",
-     "RSI 60 and turning up"
-    ]
-   },
-   {
-    "symbol": "ADANIPORTS",
-    "action": "BUY",
-    "entry": 1858.0,
-    "stop": 1780.5,
-    "target": 2013.0,
-    "score": 80,
-    "cap": "Large",
-    "reasons": [
-     "uptrend: price and 50-day above 200-day average",
-     "pulled back near 20-day/50-day average",
-     "RSI 52 and turning up"
     ]
    },
    {
     "symbol": "AXISBANK",
     "action": "BUY",
-    "entry": 1401.7,
-    "stop": 1340.13,
-    "target": 1524.84,
+    "entry": 1423.2,
+    "stop": 1343.46,
+    "target": 1582.69,
     "score": 80,
     "cap": "Large",
     "reasons": [
      "uptrend: price and 50-day above 200-day average",
      "pulled back near 20-day/50-day average",
-     "RSI 52 and turning up"
+     "RSI 57 and turning up"
     ]
    },
    {
     "symbol": "BSE",
     "action": "BUY",
-    "entry": 4149.9,
-    "stop": 3805.74,
-    "target": 4838.22,
+    "entry": 4170.0,
+    "stop": 3823.61,
+    "target": 4862.78,
     "score": 80,
     "cap": "Large",
     "reasons": [
      "uptrend: price and 50-day above 200-day average",
      "pulled back near 20-day/50-day average",
-     "RSI 54 and turning up"
-    ]
-   },
-   {
-    "symbol": "BAJAJHLDNG",
-    "action": "BUY",
-    "entry": 11823.0,
-    "stop": 11001.0,
-    "target": 13467.0,
-    "score": 80,
-    "cap": "Large",
-    "reasons": [
-     "uptrend: price and 50-day above 200-day average",
-     "pulled back near 20-day/50-day average",
-     "RSI 54 and turning up"
+     "RSI 55 and turning up"
     ]
    },
    {
     "symbol": "BOSCHLTD",
     "action": "BUY",
-    "entry": 2855.0,
-    "stop": 2543.86,
-    "target": 3477.29,
+    "entry": 2880.0,
+    "stop": 2557.3,
+    "target": 3525.41,
     "score": 80,
     "cap": "Large",
     "reasons": [
      "uptrend: price and 50-day above 200-day average",
      "pulled back near 20-day/50-day average",
-     "RSI 54 and turning up"
+     "RSI 55 and turning up"
     ]
    },
    {
     "symbol": "CHOLAFIN",
     "action": "BUY",
-    "entry": 1732.0,
-    "stop": 1641.93,
-    "target": 1912.13,
-    "score": 80,
-    "cap": "Large",
-    "reasons": [
-     "uptrend: price and 50-day above 200-day average",
-     "pulled back near 20-day/50-day average",
-     "RSI 46 and turning up"
-    ]
-   },
-   {
-    "symbol": "DLF",
-    "action": "BUY",
-    "entry": 788.15,
-    "stop": 751.2,
-    "target": 862.06,
-    "score": 80,
-    "cap": "Large",
-    "reasons": [
-     "uptrend: price and 50-day above 200-day average",
-     "pulled back near 20-day/50-day average",
-     "RSI 53 and turning up"
-    ]
-   },
-   {
-    "symbol": "GAIL",
-    "action": "BUY",
-    "entry": 182.26,
-    "stop": 173.49,
-    "target": 199.81,
-    "score": 80,
-    "cap": "Large",
-    "reasons": [
-     "uptrend: price and 50-day above 200-day average",
-     "pulled back near 20-day/50-day average",
-     "RSI 49 and turning up"
-    ]
-   },
-   {
-    "symbol": "HCLTECH",
-    "action": "BUY",
-    "entry": 1434.5,
-    "stop": 1351.62,
-    "target": 1600.26,
-    "score": 80,
-    "cap": "Large",
-    "reasons": [
-     "uptrend: price and 50-day above 200-day average",
-     "pulled back near 20-day/50-day average",
-     "RSI 50 and turning up"
-    ]
-   },
-   {
-    "symbol": "HDFCAMC",
-    "action": "BUY",
-    "entry": 2686.3,
-    "stop": 2551.1,
-    "target": 2956.71,
-    "score": 80,
-    "cap": "Large",
-    "reasons": [
-     "uptrend: price and 50-day above 200-day average",
-     "pulled back near 20-day/50-day average",
-     "RSI 54 and turning up"
-    ]
-   },
-   {
-    "symbol": "HDFCBANK",
-    "action": "BUY",
-    "entry": 847.9,
-    "stop": 802.44,
-    "target": 938.83,
-    "score": 80,
-    "cap": "Large",
-    "reasons": [
-     "uptrend: price and 50-day above 200-day average",
-     "pulled back near 20-day/50-day average",
-     "RSI 50 and turning up"
-    ]
-   },
-   {
-    "symbol": "ITC",
-    "action": "BUY",
-    "entry": 296.3,
-    "stop": 284.39,
-    "target": 320.12,
+    "entry": 1742.7,
+    "stop": 1653.77,
+    "target": 1920.57,
     "score": 80,
     "cap": "Large",
     "reasons": [
@@ -306,25 +75,11 @@
     ]
    },
    {
-    "symbol": "JSWSTEEL",
+    "symbol": "GRASIM",
     "action": "BUY",
-    "entry": 1307.1,
-    "stop": 1254.5,
-    "target": 1412.3,
-    "score": 80,
-    "cap": "Large",
-    "reasons": [
-     "uptrend: price and 50-day above 200-day average",
-     "pulled back near 20-day/50-day average",
-     "RSI 49 and turning up"
-    ]
-   },
-   {
-    "symbol": "LT",
-    "action": "BUY",
-    "entry": 4200.0,
-    "stop": 4045.91,
-    "target": 4508.19,
+    "entry": 3132.0,
+    "stop": 2994.65,
+    "target": 3406.7,
     "score": 80,
     "cap": "Large",
     "reasons": [
@@ -334,11 +89,11 @@
     ]
    },
    {
-    "symbol": "PIDILITIND",
+    "symbol": "ICICIBANK",
     "action": "BUY",
-    "entry": 1589.1,
-    "stop": 1522.01,
-    "target": 1723.28,
+    "entry": 1627.4,
+    "stop": 1560.38,
+    "target": 1761.44,
     "score": 80,
     "cap": "Large",
     "reasons": [
@@ -348,25 +103,11 @@
     ]
    },
    {
-    "symbol": "SBIN",
+    "symbol": "ITC",
     "action": "BUY",
-    "entry": 1083.0,
-    "stop": 1037.37,
-    "target": 1174.27,
-    "score": 80,
-    "cap": "Large",
-    "reasons": [
-     "uptrend: price and 50-day above 200-day average",
-     "pulled back near 20-day/50-day average",
-     "RSI 47 and turning up"
-    ]
-   },
-   {
-    "symbol": "TCS",
-    "action": "BUY",
-    "entry": 2518.9,
-    "stop": 2380.56,
-    "target": 2795.59,
+    "entry": 297.25,
+    "stop": 285.58,
+    "target": 320.6,
     "score": 80,
     "cap": "Large",
     "reasons": [
@@ -376,25 +117,95 @@
     ]
    },
    {
-    "symbol": "TECHM",
+    "symbol": "SOLARINDS",
     "action": "BUY",
-    "entry": 918.0,
-    "stop": 865.82,
-    "target": 1022.36,
+    "entry": 20400.0,
+    "stop": 19183.02,
+    "target": 22833.97,
     "score": 80,
     "cap": "Large",
     "reasons": [
      "uptrend: price and 50-day above 200-day average",
      "pulled back near 20-day/50-day average",
-     "RSI 49 and turning up"
+     "RSI 60 and turning up"
     ]
    },
    {
-    "symbol": "360ONE",
+    "symbol": "TVSMOTOR",
     "action": "BUY",
-    "entry": 1285.0,
-    "stop": 1158.57,
-    "target": 1537.87,
+    "entry": 4399.0,
+    "stop": 4178.04,
+    "target": 4840.92,
+    "score": 80,
+    "cap": "Large",
+    "reasons": [
+     "uptrend: price and 50-day above 200-day average",
+     "pulled back near 20-day/50-day average",
+     "RSI 54 and turning up"
+    ]
+   },
+   {
+    "symbol": "TITAN",
+    "action": "BUY",
+    "entry": 4750.0,
+    "stop": 4539.82,
+    "target": 5170.36,
+    "score": 80,
+    "cap": "Large",
+    "reasons": [
+     "uptrend: price and 50-day above 200-day average",
+     "pulled back near 20-day/50-day average",
+     "RSI 51 and turning up"
+    ]
+   },
+   {
+    "symbol": "ZYDUSLIFE",
+    "action": "BUY",
+    "entry": 1303.0,
+    "stop": 1211.33,
+    "target": 1486.34,
+    "score": 80,
+    "cap": "Large",
+    "reasons": [
+     "uptrend: price and 50-day above 200-day average",
+     "pulled back near 20-day/50-day average",
+     "RSI 60 and turning up"
+    ]
+   },
+   {
+    "symbol": "ABCAPITAL",
+    "action": "BUY",
+    "entry": 411.85,
+    "stop": 390.78,
+    "target": 454.0,
+    "score": 80,
+    "cap": "Mid",
+    "reasons": [
+     "uptrend: price and 50-day above 200-day average",
+     "pulled back near 20-day/50-day average",
+     "RSI 54 and turning up"
+    ]
+   },
+   {
+    "symbol": "BANKINDIA",
+    "action": "BUY",
+    "entry": 160.55,
+    "stop": 149.68,
+    "target": 182.3,
+    "score": 80,
+    "cap": "Mid",
+    "reasons": [
+     "uptrend: price and 50-day above 200-day average",
+     "pulled back near 20-day/50-day average",
+     "RSI 48 and turning up"
+    ]
+   },
+   {
+    "symbol": "FLUOROCHEM",
+    "action": "BUY",
+    "entry": 5592.0,
+    "stop": 4885.42,
+    "target": 7005.16,
     "score": 80,
     "cap": "Mid",
     "reasons": [
@@ -404,207 +215,39 @@
     ]
    },
    {
-    "symbol": "BANKINDIA",
-    "action": "BUY",
-    "entry": 160.2,
-    "stop": 149.04,
-    "target": 182.52,
-    "score": 80,
-    "cap": "Mid",
-    "reasons": [
-     "uptrend: price and 50-day above 200-day average",
-     "pulled back near 20-day/50-day average",
-     "RSI 47 and turning up"
-    ]
-   },
-   {
-    "symbol": "GLAXO",
-    "action": "BUY",
-    "entry": 2898.8,
-    "stop": 2673.19,
-    "target": 3350.02,
-    "score": 80,
-    "cap": "Mid",
-    "reasons": [
-     "uptrend: price and 50-day above 200-day average",
-     "pulled back near 20-day/50-day average",
-     "RSI 60 and turning up"
-    ]
-   },
-   {
-    "symbol": "HEROMOTOCO",
-    "action": "BUY",
-    "entry": 5330.0,
-    "stop": 5058.07,
-    "target": 5873.87,
-    "score": 80,
-    "cap": "Mid",
-    "reasons": [
-     "uptrend: price and 50-day above 200-day average",
-     "pulled back near 20-day/50-day average",
-     "RSI 50 and turning up"
-    ]
-   },
-   {
-    "symbol": "HINDPETRO",
-    "action": "BUY",
-    "entry": 396.0,
-    "stop": 374.55,
-    "target": 438.91,
-    "score": 80,
-    "cap": "Mid",
-    "reasons": [
-     "uptrend: price and 50-day above 200-day average",
-     "pulled back near 20-day/50-day average",
-     "RSI 60 and turning up"
-    ]
-   },
-   {
     "symbol": "IDFCFIRSTB",
     "action": "BUY",
-    "entry": 80.8,
-    "stop": 76.49,
-    "target": 89.42,
+    "entry": 82.18,
+    "stop": 77.83,
+    "target": 90.89,
     "score": 80,
     "cap": "Mid",
     "reasons": [
      "uptrend: price and 50-day above 200-day average",
      "pulled back near 20-day/50-day average",
-     "RSI 46 and turning up"
+     "RSI 51 and turning up"
     ]
    },
    {
-    "symbol": "ITCHOTELS",
+    "symbol": "JSWINFRA",
     "action": "BUY",
-    "entry": 201.05,
-    "stop": 182.51,
-    "target": 238.14,
+    "entry": 332.35,
+    "stop": 312.16,
+    "target": 372.73,
     "score": 80,
     "cap": "Mid",
     "reasons": [
      "uptrend: price and 50-day above 200-day average",
      "pulled back near 20-day/50-day average",
-     "RSI 62 and turning up"
+     "RSI 49 and turning up"
     ]
    },
    {
     "symbol": "KPRMILL",
     "action": "BUY",
-    "entry": 1243.4,
-    "stop": 1161.7,
-    "target": 1406.79,
-    "score": 80,
-    "cap": "Mid",
-    "reasons": [
-     "uptrend: price and 50-day above 200-day average",
-     "pulled back near 20-day/50-day average",
-     "RSI 57 and turning up"
-    ]
-   },
-   {
-    "symbol": "LICHSGFIN",
-    "action": "BUY",
-    "entry": 558.0,
-    "stop": 521.29,
-    "target": 631.42,
-    "score": 80,
-    "cap": "Mid",
-    "reasons": [
-     "uptrend: price and 50-day above 200-day average",
-     "pulled back near 20-day/50-day average",
-     "RSI 47 and turning up"
-    ]
-   },
-   {
-    "symbol": "LAURUSLABS",
-    "action": "BUY",
-    "entry": 2687.0,
-    "stop": 2438.78,
-    "target": 3183.44,
-    "score": 80,
-    "cap": "Mid",
-    "reasons": [
-     "uptrend: price and 50-day above 200-day average",
-     "pulled back near 20-day/50-day average",
-     "RSI 51 and turning up"
-    ]
-   },
-   {
-    "symbol": "MARICO",
-    "action": "BUY",
-    "entry": 937.05,
-    "stop": 890.35,
-    "target": 1030.45,
-    "score": 80,
-    "cap": "Mid",
-    "reasons": [
-     "uptrend: price and 50-day above 200-day average",
-     "pulled back near 20-day/50-day average",
-     "RSI 51 and turning up"
-    ]
-   },
-   {
-    "symbol": "MCX",
-    "action": "BUY",
-    "entry": 3908.5,
-    "stop": 3643.51,
-    "target": 4438.47,
-    "score": 80,
-    "cap": "Mid",
-    "reasons": [
-     "uptrend: price and 50-day above 200-day average",
-     "pulled back near 20-day/50-day average",
-     "RSI 51 and turning up"
-    ]
-   },
-   {
-    "symbol": "NH",
-    "action": "BUY",
-    "entry": 2003.6,
-    "stop": 1878.33,
-    "target": 2254.14,
-    "score": 80,
-    "cap": "Mid",
-    "reasons": [
-     "uptrend: price and 50-day above 200-day average",
-     "pulled back near 20-day/50-day average",
-     "RSI 53 and turning up"
-    ]
-   },
-   {
-    "symbol": "PRESTIGE",
-    "action": "BUY",
-    "entry": 1670.0,
-    "stop": 1561.27,
-    "target": 1887.46,
-    "score": 80,
-    "cap": "Mid",
-    "reasons": [
-     "uptrend: price and 50-day above 200-day average",
-     "pulled back near 20-day/50-day average",
-     "RSI 48 and turning up"
-    ]
-   },
-   {
-    "symbol": "RADICO",
-    "action": "BUY",
-    "entry": 4350.0,
-    "stop": 4112.34,
-    "target": 4825.32,
-    "score": 80,
-    "cap": "Mid",
-    "reasons": [
-     "uptrend: price and 50-day above 200-day average",
-     "pulled back near 20-day/50-day average",
-     "RSI 46 and turning up"
-    ]
-   },
-   {
-    "symbol": "UNOMINDA",
-    "action": "BUY",
-    "entry": 1420.0,
-    "stop": 1296.45,
-    "target": 1667.1,
+    "entry": 1245.9,
+    "stop": 1165.66,
+    "target": 1406.39,
     "score": 80,
     "cap": "Mid",
     "reasons": [
@@ -614,125 +257,349 @@
     ]
    },
    {
-    "symbol": "BAJAJ-AUTO",
+    "symbol": "KALYANKJIL",
     "action": "BUY",
-    "entry": 10840.0,
-    "stop": 10354.16,
-    "target": 11811.68,
-    "score": 70,
-    "cap": "Large",
-    "reasons": [
-     "uptrend: price and 50-day above 200-day average",
-     "RSI 62 and turning up",
-     "up day on above-average volume"
-    ]
-   },
-   {
-    "symbol": "EICHERMOT",
-    "action": "BUY",
-    "entry": 8485.5,
-    "stop": 7822.52,
-    "target": 9811.46,
-    "score": 70,
-    "cap": "Large",
-    "reasons": [
-     "uptrend: price and 50-day above 200-day average",
-     "RSI 64 and turning up",
-     "up day on above-average volume"
-    ]
-   },
-   {
-    "symbol": "SOLARINDS",
-    "action": "BUY",
-    "entry": 20250.0,
-    "stop": 19153.66,
-    "target": 22442.68,
-    "score": 70,
-    "cap": "Large",
+    "entry": 695.0,
+    "stop": 631.86,
+    "target": 821.27,
+    "score": 80,
+    "cap": "Mid",
     "reasons": [
      "uptrend: price and 50-day above 200-day average",
      "pulled back near 20-day/50-day average",
-     "up day on above-average volume"
+     "RSI 52 and turning up"
     ]
    },
    {
-    "symbol": "INDHOTEL",
+    "symbol": "LTTS",
     "action": "BUY",
-    "entry": 925.3,
-    "stop": 863.5,
-    "target": 1048.9,
-    "score": 70,
+    "entry": 4415.8,
+    "stop": 4141.03,
+    "target": 4965.33,
+    "score": 80,
     "cap": "Mid",
     "reasons": [
      "uptrend: price and 50-day above 200-day average",
-     "RSI 61 and turning up",
-     "up day on above-average volume"
+     "pulled back near 20-day/50-day average",
+     "RSI 50 and turning up"
     ]
    },
    {
-    "symbol": "LODHA",
+    "symbol": "LAURUSLABS",
     "action": "BUY",
-    "entry": 1280.0,
-    "stop": 1150.51,
-    "target": 1538.97,
-    "score": 70,
+    "entry": 2701.9,
+    "stop": 2451.06,
+    "target": 3203.59,
+    "score": 80,
     "cap": "Mid",
     "reasons": [
      "uptrend: price and 50-day above 200-day average",
-     "RSI 60 and turning up",
-     "up day on above-average volume"
+     "pulled back near 20-day/50-day average",
+     "RSI 52 and turning up"
     ]
    },
    {
-    "symbol": "MANKIND",
+    "symbol": "LENSKART",
     "action": "BUY",
-    "entry": 2846.5,
-    "stop": 2616.31,
-    "target": 3306.88,
-    "score": 70,
+    "entry": 730.0,
+    "stop": 691.67,
+    "target": 806.66,
+    "score": 80,
     "cap": "Mid",
     "reasons": [
      "uptrend: price and 50-day above 200-day average",
-     "RSI 61 and turning up",
-     "up day on above-average volume"
+     "pulled back near 20-day/50-day average",
+     "RSI 55 and turning up"
+    ]
+   },
+   {
+    "symbol": "MARICO",
+    "action": "BUY",
+    "entry": 949.5,
+    "stop": 893.94,
+    "target": 1060.63,
+    "score": 80,
+    "cap": "Mid",
+    "reasons": [
+     "uptrend: price and 50-day above 200-day average",
+     "pulled back near 20-day/50-day average",
+     "RSI 55 and turning up"
+    ]
+   },
+   {
+    "symbol": "PAYTM",
+    "action": "BUY",
+    "entry": 1708.0,
+    "stop": 1602.79,
+    "target": 1918.41,
+    "score": 80,
+    "cap": "Mid",
+    "reasons": [
+     "uptrend: price and 50-day above 200-day average",
+     "pulled back near 20-day/50-day average",
+     "RSI 52 and turning up"
+    ]
+   },
+   {
+    "symbol": "PERSISTENT",
+    "action": "BUY",
+    "entry": 6240.0,
+    "stop": 5900.49,
+    "target": 6919.01,
+    "score": 80,
+    "cap": "Mid",
+    "reasons": [
+     "uptrend: price and 50-day above 200-day average",
+     "pulled back near 20-day/50-day average",
+     "RSI 52 and turning up"
+    ]
+   },
+   {
+    "symbol": "PRESTIGE",
+    "action": "BUY",
+    "entry": 1672.0,
+    "stop": 1563.94,
+    "target": 1888.12,
+    "score": 80,
+    "cap": "Mid",
+    "reasons": [
+     "uptrend: price and 50-day above 200-day average",
+     "pulled back near 20-day/50-day average",
+     "RSI 48 and turning up"
     ]
    }
   ],
   "intraday": [
    {
-    "symbol": "IRFC",
-    "action": "SELL below",
-    "entry": 73.81,
-    "stop": 74.83,
-    "target": 72.29,
-    "score": 70,
-    "cap": "Large",
-    "reasons": [
-     "narrowest range of last 7 days (NR7)",
-     "inside day",
-     "trend down (below 20 and 50-day averages)"
-    ]
-   },
-   {
-    "symbol": "TATACONSUM",
-    "action": "SELL below",
-    "entry": 1061.81,
-    "stop": 1088.0,
-    "target": 1022.54,
-    "score": 70,
-    "cap": "Large",
-    "reasons": [
-     "narrowest range of last 7 days (NR7)",
-     "inside day",
-     "trend down (below 20 and 50-day averages)"
-    ]
-   },
-   {
-    "symbol": "360ONE",
+    "symbol": "BAJAJHLDNG",
     "action": "BUY above",
-    "entry": 1299.47,
-    "stop": 1271.1,
-    "target": 1342.04,
+    "entry": 11917.82,
+    "stop": 11646.0,
+    "target": 12325.55,
+    "score": 70,
+    "cap": "Large",
+    "reasons": [
+     "narrowest range of last 7 days (NR7)",
+     "inside day",
+     "trend up (above 20 and 50-day averages)"
+    ]
+   },
+   {
+    "symbol": "BRITANNIA",
+    "action": "SELL below",
+    "entry": 4565.75,
+    "stop": 4625.9,
+    "target": 4475.52,
+    "score": 70,
+    "cap": "Large",
+    "reasons": [
+     "narrowest range of last 7 days (NR7)",
+     "inside day",
+     "trend down (below 20 and 50-day averages)"
+    ]
+   },
+   {
+    "symbol": "CANBK",
+    "action": "SELL below",
+    "entry": 119.22,
+    "stop": 121.0,
+    "target": 116.54,
+    "score": 70,
+    "cap": "Large",
+    "reasons": [
+     "narrowest range of last 7 days (NR7)",
+     "inside day",
+     "trend down (below 20 and 50-day averages)"
+    ]
+   },
+   {
+    "symbol": "CUMMINSIND",
+    "action": "SELL below",
+    "entry": 4163.39,
+    "stop": 4224.5,
+    "target": 4071.73,
+    "score": 70,
+    "cap": "Large",
+    "reasons": [
+     "narrowest range of last 7 days (NR7)",
+     "inside day",
+     "trend down (below 20 and 50-day averages)"
+    ]
+   },
+   {
+    "symbol": "DIVISLAB",
+    "action": "BUY above",
+    "entry": 13198.78,
+    "stop": 12971.0,
+    "target": 13540.44,
+    "score": 70,
+    "cap": "Large",
+    "reasons": [
+     "narrowest range of last 7 days (NR7)",
+     "inside day",
+     "trend up (above 20 and 50-day averages)"
+    ]
+   },
+   {
+    "symbol": "GRASIM",
+    "action": "BUY above",
+    "entry": 3151.87,
+    "stop": 3105.3,
+    "target": 3221.72,
+    "score": 70,
+    "cap": "Large",
+    "reasons": [
+     "narrowest range of last 7 days (NR7)",
+     "inside day",
+     "trend up (above 20 and 50-day averages)"
+    ]
+   },
+   {
+    "symbol": "HCLTECH",
+    "action": "SELL below",
+    "entry": 1406.28,
+    "stop": 1433.1,
+    "target": 1366.05,
+    "score": 70,
+    "cap": "Large",
+    "reasons": [
+     "narrowest range of last 7 days (NR7)",
+     "inside day",
+     "trend down (below 20 and 50-day averages)"
+    ]
+   },
+   {
+    "symbol": "MAXHEALTH",
+    "action": "BUY above",
+    "entry": 1115.12,
+    "stop": 1097.9,
+    "target": 1140.94,
+    "score": 70,
+    "cap": "Large",
+    "reasons": [
+     "narrowest range of last 7 days (NR7)",
+     "inside day",
+     "trend up (above 20 and 50-day averages)"
+    ]
+   },
+   {
+    "symbol": "MOTHERSON",
+    "action": "SELL below",
+    "entry": 162.72,
+    "stop": 165.12,
+    "target": 159.11,
+    "score": 70,
+    "cap": "Large",
+    "reasons": [
+     "narrowest range of last 7 days (NR7)",
+     "inside day",
+     "trend down (below 20 and 50-day averages)"
+    ]
+   },
+   {
+    "symbol": "SIEMENS",
+    "action": "BUY above",
+    "entry": 3788.55,
+    "stop": 3731.8,
+    "target": 3873.67,
+    "score": 70,
+    "cap": "Large",
+    "reasons": [
+     "narrowest range of last 7 days (NR7)",
+     "inside day",
+     "trend up (above 20 and 50-day averages)"
+    ]
+   },
+   {
+    "symbol": "TATACAP",
+    "action": "BUY above",
+    "entry": 344.41,
+    "stop": 339.75,
+    "target": 351.41,
+    "score": 70,
+    "cap": "Large",
+    "reasons": [
+     "narrowest range of last 7 days (NR7)",
+     "inside day",
+     "trend up (above 20 and 50-day averages)"
+    ]
+   },
+   {
+    "symbol": "TCS",
+    "action": "SELL below",
+    "entry": 2480.15,
+    "stop": 2516.6,
+    "target": 2425.47,
+    "score": 70,
+    "cap": "Large",
+    "reasons": [
+     "narrowest range of last 7 days (NR7)",
+     "inside day",
+     "trend down (below 20 and 50-day averages)"
+    ]
+   },
+   {
+    "symbol": "IDEA",
+    "action": "SELL below",
+    "entry": 9.93,
+    "stop": 10.14,
+    "target": 9.62,
+    "score": 70,
+    "cap": "Large",
+    "reasons": [
+     "narrowest range of last 7 days (NR7)",
+     "inside day",
+     "trend down (below 20 and 50-day averages)"
+    ]
+   },
+   {
+    "symbol": "AIAENG",
+    "action": "SELL below",
+    "entry": 3055.52,
+    "stop": 3109.9,
+    "target": 2973.95,
+    "score": 70,
+    "cap": "Mid",
+    "reasons": [
+     "narrowest range of last 7 days (NR7)",
+     "inside day",
+     "trend down (below 20 and 50-day averages)"
+    ]
+   },
+   {
+    "symbol": "MAHABANK",
+    "action": "SELL below",
+    "entry": 84.46,
+    "stop": 86.15,
+    "target": 81.93,
+    "score": 70,
+    "cap": "Mid",
+    "reasons": [
+     "narrowest range of last 7 days (NR7)",
+     "inside day",
+     "trend down (below 20 and 50-day averages)"
+    ]
+   },
+   {
+    "symbol": "BLUESTARCO",
+    "action": "SELL below",
+    "entry": 1533.76,
+    "stop": 1568.7,
+    "target": 1481.35,
+    "score": 70,
+    "cap": "Mid",
+    "reasons": [
+     "narrowest range of last 7 days (NR7)",
+     "inside day",
+     "trend down (below 20 and 50-day averages)"
+    ]
+   },
+   {
+    "symbol": "COFORGE",
+    "action": "BUY above",
+    "entry": 2292.72,
+    "stop": 2262.2,
+    "target": 2338.5,
     "score": 70,
     "cap": "Mid",
     "reasons": [
@@ -742,11 +609,39 @@
     ]
    },
    {
-    "symbol": "BERGEPAINT",
+    "symbol": "DABUR",
     "action": "SELL below",
-    "entry": 413.28,
-    "stop": 421.0,
-    "target": 401.7,
+    "entry": 370.22,
+    "stop": 374.6,
+    "target": 363.66,
+    "score": 70,
+    "cap": "Mid",
+    "reasons": [
+     "narrowest range of last 7 days (NR7)",
+     "inside day",
+     "trend down (below 20 and 50-day averages)"
+    ]
+   },
+   {
+    "symbol": "DALBHARAT",
+    "action": "SELL below",
+    "entry": 1306.05,
+    "stop": 1327.2,
+    "target": 1274.33,
+    "score": 70,
+    "cap": "Mid",
+    "reasons": [
+     "narrowest range of last 7 days (NR7)",
+     "inside day",
+     "trend down (below 20 and 50-day averages)"
+    ]
+   },
+   {
+    "symbol": "DIXON",
+    "action": "SELL below",
+    "entry": 11502.93,
+    "stop": 11710.0,
+    "target": 11192.32,
     "score": 70,
     "cap": "Mid",
     "reasons": [
@@ -758,9 +653,163 @@
    {
     "symbol": "FEDERALBNK",
     "action": "SELL below",
-    "entry": 337.26,
-    "stop": 343.25,
-    "target": 328.28,
+    "entry": 337.69,
+    "stop": 341.85,
+    "target": 331.45,
+    "score": 70,
+    "cap": "Mid",
+    "reasons": [
+     "narrowest range of last 7 days (NR7)",
+     "inside day",
+     "trend down (below 20 and 50-day averages)"
+    ]
+   },
+   {
+    "symbol": "FACT",
+    "action": "SELL below",
+    "entry": 746.2,
+    "stop": 757.55,
+    "target": 729.17,
+    "score": 70,
+    "cap": "Mid",
+    "reasons": [
+     "narrowest range of last 7 days (NR7)",
+     "inside day",
+     "trend down (below 20 and 50-day averages)"
+    ]
+   },
+   {
+    "symbol": "GLAXO",
+    "action": "BUY above",
+    "entry": 2906.67,
+    "stop": 2852.2,
+    "target": 2988.38,
+    "score": 70,
+    "cap": "Mid",
+    "reasons": [
+     "narrowest range of last 7 days (NR7)",
+     "inside day",
+     "trend up (above 20 and 50-day averages)"
+    ]
+   },
+   {
+    "symbol": "HAVELLS",
+    "action": "SELL below",
+    "entry": 1021.14,
+    "stop": 1035.7,
+    "target": 999.3,
+    "score": 70,
+    "cap": "Mid",
+    "reasons": [
+     "narrowest range of last 7 days (NR7)",
+     "inside day",
+     "trend down (below 20 and 50-day averages)"
+    ]
+   },
+   {
+    "symbol": "ICICILIFE",
+    "action": "SELL below",
+    "entry": 429.36,
+    "stop": 436.55,
+    "target": 418.56,
+    "score": 70,
+    "cap": "Mid",
+    "reasons": [
+     "narrowest range of last 7 days (NR7)",
+     "inside day",
+     "trend down (below 20 and 50-day averages)"
+    ]
+   },
+   {
+    "symbol": "INDIANB",
+    "action": "SELL below",
+    "entry": 830.71,
+    "stop": 841.7,
+    "target": 814.21,
+    "score": 70,
+    "cap": "Mid",
+    "reasons": [
+     "narrowest range of last 7 days (NR7)",
+     "inside day",
+     "trend down (below 20 and 50-day averages)"
+    ]
+   },
+   {
+    "symbol": "NAUKRI",
+    "action": "SELL below",
+    "entry": 1127.85,
+    "stop": 1150.0,
+    "target": 1094.63,
+    "score": 70,
+    "cap": "Mid",
+    "reasons": [
+     "narrowest range of last 7 days (NR7)",
+     "inside day",
+     "trend down (below 20 and 50-day averages)"
+    ]
+   },
+   {
+    "symbol": "IPCALAB",
+    "action": "SELL below",
+    "entry": 1791.52,
+    "stop": 1822.2,
+    "target": 1745.5,
+    "score": 70,
+    "cap": "Mid",
+    "reasons": [
+     "narrowest range of last 7 days (NR7)",
+     "inside day",
+     "trend down (below 20 and 50-day averages)"
+    ]
+   },
+   {
+    "symbol": "JKCEMENT",
+    "action": "SELL below",
+    "entry": 4916.16,
+    "stop": 5010.0,
+    "target": 4775.4,
+    "score": 70,
+    "cap": "Mid",
+    "reasons": [
+     "narrowest range of last 7 days (NR7)",
+     "inside day",
+     "trend down (below 20 and 50-day averages)"
+    ]
+   },
+   {
+    "symbol": "LLOYDSME",
+    "action": "SELL below",
+    "entry": 1447.46,
+    "stop": 1489.1,
+    "target": 1385.01,
+    "score": 70,
+    "cap": "Mid",
+    "reasons": [
+     "narrowest range of last 7 days (NR7)",
+     "inside day",
+     "trend down (below 20 and 50-day averages)"
+    ]
+   },
+   {
+    "symbol": "MANKIND",
+    "action": "BUY above",
+    "entry": 2853.21,
+    "stop": 2810.0,
+    "target": 2918.02,
+    "score": 70,
+    "cap": "Mid",
+    "reasons": [
+     "narrowest range of last 7 days (NR7)",
+     "inside day",
+     "trend up (above 20 and 50-day averages)"
+    ]
+   },
+   {
+    "symbol": "NHPC",
+    "action": "SELL below",
+    "entry": 76.29,
+    "stop": 77.32,
+    "target": 74.76,
     "score": 70,
     "cap": "Mid",
     "reasons": [
@@ -772,9 +821,9 @@
    {
     "symbol": "OFSS",
     "action": "SELL below",
-    "entry": 8954.75,
-    "stop": 9164.0,
-    "target": 8640.88,
+    "entry": 8990.49,
+    "stop": 9128.5,
+    "target": 8783.48,
     "score": 70,
     "cap": "Mid",
     "reasons": [
@@ -784,11 +833,25 @@
     ]
    },
    {
-    "symbol": "PAGEIND",
+    "symbol": "RADICO",
     "action": "SELL below",
-    "entry": 28681.86,
-    "stop": 29215.0,
-    "target": 27882.15,
+    "entry": 4293.61,
+    "stop": 4355.2,
+    "target": 4201.22,
+    "score": 70,
+    "cap": "Mid",
+    "reasons": [
+     "narrowest range of last 7 days (NR7)",
+     "inside day",
+     "trend down (below 20 and 50-day averages)"
+    ]
+   },
+   {
+    "symbol": "SAIL",
+    "action": "SELL below",
+    "entry": 142.54,
+    "stop": 144.99,
+    "target": 138.86,
     "score": 70,
     "cap": "Mid",
     "reasons": [
@@ -800,9 +863,9 @@
    {
     "symbol": "SUPREMEIND",
     "action": "SELL below",
-    "entry": 2854.11,
-    "stop": 2914.9,
-    "target": 2762.93,
+    "entry": 2867.72,
+    "stop": 2907.8,
+    "target": 2807.6,
     "score": 70,
     "cap": "Mid",
     "reasons": [
@@ -812,11 +875,11 @@
     ]
    },
    {
-    "symbol": "UPL",
+    "symbol": "THERMAX",
     "action": "SELL below",
-    "entry": 463.38,
-    "stop": 473.2,
-    "target": 448.65,
+    "entry": 2558.6,
+    "stop": 2599.9,
+    "target": 2496.65,
     "score": 70,
     "cap": "Mid",
     "reasons": [
@@ -826,25 +889,11 @@
     ]
    },
    {
-    "symbol": "PATANJALI",
+    "symbol": "JSWSTEEL",
     "action": "SELL below",
-    "entry": 222.54,
-    "stop": 243.12,
-    "target": 191.68,
-    "score": 65,
-    "cap": "Mid",
-    "reasons": [
-     "inside day",
-     "volume 2.4x the 20-day average",
-     "trend down (below 20 and 50-day averages)"
-    ]
-   },
-   {
-    "symbol": "AMBUJACEM",
-    "action": "SELL below",
-    "entry": 314.95,
-    "stop": 322.0,
-    "target": 304.37,
+    "entry": 1288.24,
+    "stop": 1303.6,
+    "target": 1265.2,
     "score": 50,
     "cap": "Large",
     "reasons": [
@@ -853,11 +902,24 @@
     ]
    },
    {
-    "symbol": "CIPLA",
+    "symbol": "JINDALSTEL",
+    "action": "SELL below",
+    "entry": 1074.67,
+    "stop": 1089.8,
+    "target": 1051.98,
+    "score": 50,
+    "cap": "Large",
+    "reasons": [
+     "narrowest range of last 7 days (NR7)",
+     "trend down (below 20 and 50-day averages)"
+    ]
+   },
+   {
+    "symbol": "KOTAKBANK",
     "action": "BUY above",
-    "entry": 1511.77,
-    "stop": 1487.6,
-    "target": 1548.02,
+    "entry": 524.47,
+    "stop": 514.85,
+    "target": 538.9,
     "score": 50,
     "cap": "Large",
     "reasons": [
@@ -866,11 +928,76 @@
     ]
    },
    {
-    "symbol": "AIIL",
+    "symbol": "LTM",
     "action": "SELL below",
-    "entry": 460.96,
-    "stop": 475.95,
-    "target": 438.47,
+    "entry": 4046.1,
+    "stop": 4116.4,
+    "target": 3940.64,
+    "score": 50,
+    "cap": "Large",
+    "reasons": [
+     "narrowest range of last 7 days (NR7)",
+     "trend down (below 20 and 50-day averages)"
+    ]
+   },
+   {
+    "symbol": "ONGC",
+    "action": "SELL below",
+    "entry": 215.2,
+    "stop": 217.55,
+    "target": 211.67,
+    "score": 50,
+    "cap": "Large",
+    "reasons": [
+     "narrowest range of last 7 days (NR7)",
+     "trend down (below 20 and 50-day averages)"
+    ]
+   },
+   {
+    "symbol": "TATACONSUM",
+    "action": "SELL below",
+    "entry": 1076.32,
+    "stop": 1096.7,
+    "target": 1045.75,
+    "score": 50,
+    "cap": "Large",
+    "reasons": [
+     "narrowest range of last 7 days (NR7)",
+     "trend down (below 20 and 50-day averages)"
+    ]
+   },
+   {
+    "symbol": "ALKEM",
+    "action": "BUY above",
+    "entry": 5323.12,
+    "stop": 5262.5,
+    "target": 5414.06,
+    "score": 50,
+    "cap": "Mid",
+    "reasons": [
+     "narrowest range of last 7 days (NR7)",
+     "trend up (above 20 and 50-day averages)"
+    ]
+   },
+   {
+    "symbol": "ASTERDM",
+    "action": "BUY above",
+    "entry": 859.83,
+    "stop": 836.75,
+    "target": 894.46,
+    "score": 50,
+    "cap": "Mid",
+    "reasons": [
+     "narrowest range of last 7 days (NR7)",
+     "trend up (above 20 and 50-day averages)"
+    ]
+   },
+   {
+    "symbol": "BAJAJHFL",
+    "action": "SELL below",
+    "entry": 76.68,
+    "stop": 77.5,
+    "target": 75.46,
     "score": 50,
     "cap": "Mid",
     "reasons": [
@@ -879,11 +1006,11 @@
     ]
    },
    {
-    "symbol": "HEXT",
+    "symbol": "GMRAIRPORT",
     "action": "SELL below",
-    "entry": 448.4,
-    "stop": 456.0,
-    "target": 437.0,
+    "entry": 89.91,
+    "stop": 91.09,
+    "target": 88.13,
     "score": 50,
     "cap": "Mid",
     "reasons": [
@@ -892,11 +1019,11 @@
     ]
    },
    {
-    "symbol": "ICICILIFE",
+    "symbol": "JSL",
     "action": "SELL below",
-    "entry": 429.06,
-    "stop": 438.6,
-    "target": 414.76,
+    "entry": 692.43,
+    "stop": 702.0,
+    "target": 678.07,
     "score": 50,
     "cap": "Mid",
     "reasons": [
@@ -905,24 +1032,11 @@
     ]
    },
    {
-    "symbol": "IOB",
+    "symbol": "MPHASIS",
     "action": "SELL below",
-    "entry": 26.83,
-    "stop": 27.24,
-    "target": 26.21,
-    "score": 50,
-    "cap": "Mid",
-    "reasons": [
-     "narrowest range of last 7 days (NR7)",
-     "trend down (below 20 and 50-day averages)"
-    ]
-   },
-   {
-    "symbol": "IPCALAB",
-    "action": "SELL below",
-    "entry": 1784.29,
-    "stop": 1824.7,
-    "target": 1723.68,
+    "entry": 2256.08,
+    "stop": 2288.5,
+    "target": 2207.45,
     "score": 50,
     "cap": "Mid",
     "reasons": [
@@ -933,9 +1047,9 @@
    {
     "symbol": "OBEROIRLTY",
     "action": "SELL below",
-    "entry": 1682.81,
-    "stop": 1727.8,
-    "target": 1615.33,
+    "entry": 1696.99,
+    "stop": 1728.7,
+    "target": 1649.43,
     "score": 50,
     "cap": "Mid",
     "reasons": [
@@ -946,9 +1060,9 @@
    {
     "symbol": "SBICARD",
     "action": "SELL below",
-    "entry": 515.32,
-    "stop": 523.95,
-    "target": 502.39,
+    "entry": 514.97,
+    "stop": 522.1,
+    "target": 504.28,
     "score": 50,
     "cap": "Mid",
     "reasons": [
@@ -957,11 +1071,11 @@
     ]
    },
    {
-    "symbol": "SHREECEM",
+    "symbol": "SRF",
     "action": "SELL below",
-    "entry": 21744.89,
-    "stop": 22110.0,
-    "target": 21197.23,
+    "entry": 2449.45,
+    "stop": 2493.8,
+    "target": 2382.93,
     "score": 50,
     "cap": "Mid",
     "reasons": [
@@ -970,11 +1084,24 @@
     ]
    },
    {
-    "symbol": "TATACOMM",
+    "symbol": "SUNDARMFIN",
     "action": "SELL below",
-    "entry": 1625.74,
-    "stop": 1666.9,
-    "target": 1564.0,
+    "entry": 4009.04,
+    "stop": 4071.6,
+    "target": 3915.19,
+    "score": 50,
+    "cap": "Mid",
+    "reasons": [
+     "narrowest range of last 7 days (NR7)",
+     "trend down (below 20 and 50-day averages)"
+    ]
+   },
+   {
+    "symbol": "UPL",
+    "action": "SELL below",
+    "entry": 467.88,
+    "stop": 476.6,
+    "target": 454.8,
     "score": 50,
     "cap": "Mid",
     "reasons": [

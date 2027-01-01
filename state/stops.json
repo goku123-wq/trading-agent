@@ -502,5 +502,23 @@
     "stop": 318.14,
     "symbol": "PETRONET",
     "target": 374.57
+  },
+  {
+    "entry": 1303.0,
+    "opened": "2027-01-01",
+    "side": "LONG",
+    "source": "report",
+    "stop": 1211.33,
+    "symbol": "ZYDUSLIFE",
+    "target": 1486.34
+  },
+  {
+    "entry": 5592.0,
+    "opened": "2027-01-01",
+    "side": "LONG",
+    "source": "report",
+    "stop": 4885.42,
+    "symbol": "FLUOROCHEM",
+    "target": 7005.16
   }
 ]
